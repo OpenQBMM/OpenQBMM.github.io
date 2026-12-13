@@ -1,0 +1,26 @@
+var searchData=
+[
+  ['q_0',['q',['../a03558.html#ab6e9d71b0d0b6bb95785fd8aa4d2b5ac',1,'Foam::wallBoilingFvPatchScalarField']]],
+  ['qevaporation_1',['qEvaporation',['../a03558.html#a974919168628068408dc325d27320b06',1,'Foam::wallBoilingFvPatchScalarField']]],
+  ['qliquid_2',['qLiquid',['../a03558.html#adf7663db1327df84f6f03f6d18984ca7',1,'Foam::wallBoilingFvPatchScalarField']]],
+  ['quadrature_3',['quadrature',['../a02866.html#a3206d1039f3b9e851c2b4618dd572522',1,'Foam::GolubWelsch::quadrature()'],['../a02970.html#ab2236aaf0d12144c3879bf868e8eb5b6',1,'Foam::PDFTransportModels::univariatePDFTransportModel::quadrature()'],['../a02974.html#a182d17433b88b32ae946865a6d10599d',1,'Foam::PDFTransportModels::velocityPDFTransportModel::quadrature()'],['../a03562.html#a491199a7d7e9cb1fc66675eb0071d3df',1,'Foam::dispersedPhase::quadrature()'],['../a04373.html#a3b1847572c8e3667260d19128a053c55',1,'quadrature:&#160;createFields.H']]],
+  ['quadrature_5f_4',['quadrature_',['../a02774.html#aa176419c5d1e952082a38ed55f7772cb',1,'Foam::mixingSubModels::reactionModel::quadrature_'],['../a02818.html#aa176419c5d1e952082a38ed55f7772cb',1,'Foam::fvQuadraturePatch::quadrature_'],['../a02970.html#a361a5db58115527d309f685e0d9d3866',1,'Foam::PDFTransportModels::univariatePDFTransportModel::quadrature_'],['../a02974.html#ab475ee95b26fe6da9baaa60671c55c4c',1,'Foam::PDFTransportModels::velocityPDFTransportModel::quadrature_'],['../a03126.html#aa176419c5d1e952082a38ed55f7772cb',1,'Foam::populationBalanceSubModels::collisionKernel::quadrature_'],['../a04026.html#a8008fbe3b18240eb250d2803a5a3494c',1,'Foam::vdf::vdfPhaseModel::quadrature_']]],
+  ['quadratureapproximation_5',['quadratureApproximation',['../a03238.html',1,'quadratureApproximation&lt; momentType, nodeType &gt;'],['../a03238.html#a9962e51847afa648c3ad75dd9600db0c',1,'Foam::quadratureApproximation::quadratureApproximation(const word &amp;name, const fvMesh &amp;mesh, const List&lt; supportType &gt; &amp;supports)'],['../a03238.html#aeff11df4531d27cd8235c9cf9fd6b59d',1,'Foam::quadratureApproximation::quadratureApproximation(const word &amp;dictName, const word &amp;name, const momentFieldSetType &amp;mFieldSet, bool calcQuadratureOnCreation=false)']]],
+  ['quadratureapproximation_2ec_6',['quadratureApproximation.C',['../a00056.html',1,'']]],
+  ['quadratureapproximation_2eh_7',['quadratureApproximation.H',['../a00053.html',1,'']]],
+  ['quadratureapproximation_3c_20volscalarmoment_2c_20volscalarnode_20_3e_8',['quadratureApproximation&lt; volScalarMoment, volScalarNode &gt;',['../a03238.html',1,'Foam']]],
+  ['quadratureapproximation_3c_20volvelocitymoment_2c_20volvelocitynode_20_3e_9',['quadratureApproximation&lt; volVelocityMoment, volVelocityNode &gt;',['../a03238.html',1,'Foam']]],
+  ['quadratureapproximationi_2eh_10',['quadratureApproximationI.H',['../a00050.html',1,'']]],
+  ['quadratureapproximations_2eh_11',['quadratureApproximations.H',['../a00047.html',1,'']]],
+  ['quadraturenode_12',['quadratureNode',['../a03242.html',1,'quadratureNode&lt; scalarType, vectorType &gt;'],['../a03242.html#ac142522302fc68a60ba3f4706e1fe102',1,'Foam::quadratureNode::quadratureNode(const word &amp;name, const word &amp;distributionName, const fvMesh &amp;mesh, const dimensionSet &amp;weightDimensions, const PtrList&lt; dimensionSet &gt; &amp;abscissaeDimensions, const wordList &amp;boundaryTypes)'],['../a03242.html#a763f3e8c60ae2fc702363885d895977f',1,'Foam::quadratureNode::quadratureNode(const word &amp;name, const word &amp;distributionName, const fvMesh &amp;mesh, const dimensionSet &amp;weightDimensions, const PtrList&lt; dimensionSet &gt; &amp;abscissaeDimensions)']]],
+  ['quadraturenode_2ec_13',['quadratureNode.C',['../a00044.html',1,'']]],
+  ['quadraturenode_2eh_14',['quadratureNode.H',['../a00041.html',1,'']]],
+  ['quadraturenode_3c_20surfacescalarfield_2c_20surfacevectorfield_20_3e_15',['quadratureNode&lt; surfaceScalarField, surfaceVectorField &gt;',['../a03242.html',1,'Foam']]],
+  ['quadraturenode_3c_20volscalarfield_2c_20volvectorfield_20_3e_16',['quadratureNode&lt; volScalarField, volVectorField &gt;',['../a03242.html',1,'Foam']]],
+  ['quadraturenodei_2eh_17',['quadratureNodeI.H',['../a00038.html',1,'']]],
+  ['quadraturenodes_2eh_18',['quadratureNodes.H',['../a00035.html',1,'']]],
+  ['quenchingcoefficient_19',['quenchingCoefficient',['../a02694.html#adeee7d6e3cc2a637e137270d52b10b62',1,'Foam::interfacialTransfer::heatFluxPartitionModel::quenchingCoefficient()'],['../a02698.html#af7d119c4b8dac238ea526740818e191c',1,'Foam::interfacialTransfer::heatFluxPartitionModels::KurulPodowski::quenchingCoefficient()']]],
+  ['qvapour_20',['qVapour',['../a03558.html#a4d51379ce547440ccff9446f66719ef9',1,'Foam::wallBoilingFvPatchScalarField']]],
+  ['qvapourface_21',['qVapourFace',['../a03558.html#a3840da47a5f3cae6ada9129d60efe43b',1,'Foam::wallBoilingFvPatchScalarField']]],
+  ['qwall_22',['qWall',['../a03558.html#a48bb8eac601755a4f7424903b6153cb7',1,'Foam::wallBoilingFvPatchScalarField']]]
+];

@@ -1,0 +1,2513 @@
+\documentclass{article}
+\usepackage{iftex}
+\usepackage{ifthen}
+\usepackage{epsfig}
+\usepackage[utf8]{inputenc}
+\usepackage{xcolor}
+\color{white}
+\pagecolor{black}
+% Packages requested by user
+\usepackage{/home/alberto/OpenFOAM-v2612/openfoam/doc/Doxygen/Macros/tensorOperator}
+
+\ifPDFTeX
+\usepackage{newunicodechar}
+  \makeatletter
+    \def\doxynewunicodechar#1#2{%
+    \@tempswafalse
+    \edef\nuc@tempa{\detokenize{#1}}%
+    \if\relax\nuc@tempa\relax
+      \nuc@emptyargerr
+    \else
+      \edef\@tempb{\expandafter\@car\nuc@tempa\@nil}%
+      \nuc@check
+      \if@tempswa
+        \@namedef{u8:\nuc@tempa}{#2}%
+      \fi
+    \fi
+  }
+  \makeatother
+  \doxynewunicodechar{⁻}{${}^{-}$}% Superscript minus
+  \doxynewunicodechar{²}{${}^{2}$}% Superscript two
+  \doxynewunicodechar{³}{${}^{3}$}% Superscript three
+
+\fi
+\pagestyle{empty}
+\begin{document}
+\[    E = \max\left(1 - C \frac{y}{d}, E_0\right)
+\]
+\pagebreak
+
+$        y       $
+\pagebreak
+
+$        d       $
+\pagebreak
+
+$        E_0     $
+\pagebreak
+
+$        C       $
+\pagebreak
+
+\[    K = K_{1\,and\,2} (f_1 - f_2) + K_{1\,in\,2} (1 - f_1)
+      + K_{2\,in\,1} f_2
+\]
+\pagebreak
+
+\[    f_1 = \frac{1}{2}\left[1 + \tanh\left(\frac{4}{s}
+        (\alpha_1 - \alpha_{d,1})\right)\right],
+    \qquad
+    f_2 = \frac{1}{2}\left[1 + \tanh\left(\frac{4}{s}
+        (\alpha_{d,2} - \alpha_2)\right)\right]
+\]
+\pagebreak
+
+$\alpha_{d,i}$
+\pagebreak
+
+\[    f_1 = \min\left(\max\left(\frac{\alpha_1 - \alpha_{f,1}}
+        {\alpha_{p,1} - \alpha_{f,1}}, 0\right), 1\right),
+    \qquad
+    f_2 = \min\left(\max\left(\frac{\alpha_{p,2} - \alpha_2}
+        {\alpha_{p,2} - \alpha_{f,2}}, 0\right), 1\right)
+\]
+\pagebreak
+
+$\alpha_{f,i}$
+\pagebreak
+
+$\alpha_{p,i}$
+\pagebreak
+
+$\alpha_{f,1} \le 1 -
+\alpha_{p,2}$
+\pagebreak
+
+$\alpha_{p,1} \le 1 - \alpha_{f,2}$
+\pagebreak
+
+\[    S = \frac{c_L}{c^*}
+\]
+\pagebreak
+
+\[      d^* = \frac{4 \sigma}{(S - 1) p}
+\]
+\pagebreak
+
+\[    J = N_L f_0 \exp\left(-\frac{\Delta G^*}{k_B T}\right),
+    \qquad
+    \Delta G^* = \frac{16 \pi \sigma^3 \phi}{3 \Delta p^2},
+    \qquad
+    \phi = \frac{(2 - \cos\theta)(1 + \cos\theta)^2}{4}
+\]
+\pagebreak
+
+$\Delta p = (S - 1) p$
+\pagebreak
+
+$\sigma$
+\pagebreak
+
+$N_L = c/m$
+\pagebreak
+
+$m = W/N_A$
+\pagebreak
+
+$f_0 = (2 \sigma/(\pi m))^{1/2}$
+\pagebreak
+
+$\phi$
+\pagebreak
+
+$\theta$
+\pagebreak
+
+\[    J =
+    \left\{ \begin{array}{ll}
+        C (S - S_c)^n & S > S_c \\
+        0             & S \le S_c
+    \end{array} \right.
+\]
+\pagebreak
+
+$        S       $
+\pagebreak
+
+$        S_c     $
+\pagebreak
+
+$        n       $
+\pagebreak
+
+\[    \partial_t f + \nabla_x \cdot (u f - P \nabla_u f) + \dots = 0
+\]
+\pagebreak
+
+$P M_{k,0} \delta_{ij}$
+\pagebreak
+
+$M_{k,e_j}$
+\pagebreak
+
+\[    p_b = \rho_e \alpha P, \qquad \rho_e = \rho_d + C_{vm} \rho_c
+\]
+\pagebreak
+
+$\alpha$
+\pagebreak
+
+$C_{vm}$
+\pagebreak
+
+$\alpha P = G(\alpha) S$
+\pagebreak
+
+$|U_r|^2$
+\pagebreak
+
+$G'$
+\pagebreak
+
+$G' S \nabla \alpha + G \nabla S$
+\pagebreak
+
+$x (1 - x) v_\infty^2$
+\pagebreak
+
+\[    \alpha P = G(\alpha) v_\infty^2, \qquad
+    G = \alpha x \left[(1 - x)
+      + 2 (1 + e) \alpha_{cp} x (1 + c + c^2)\right]
+\]
+\pagebreak
+
+$x = \alpha/\alpha_{cp}$
+\pagebreak
+
+$c = x^{1/3}$
+\pagebreak
+
+$(1 + e) \alpha_{cp} \ge 1/2$
+\pagebreak
+
+$v_\infty$
+\pagebreak
+
+$K_i(v_\infty) v_\infty = |\rho_c - \rho_d| |g|$
+\pagebreak
+
+$v_\infty (1 - \alpha)^2$
+\pagebreak
+
+$K (U_c - U_d)$
+\pagebreak
+
+\[    K = \max(\alpha_d, \alpha_r) K_i,
+    \qquad
+    K_i = 0.75\, C_d Re\, C_s \frac{\rho_c \nu_c}{d^2}
+\]
+\pagebreak
+
+$\alpha_d$
+\pagebreak
+
+$\rho_c$
+\pagebreak
+
+$\nu_c$
+\pagebreak
+
+$C_s$
+\pagebreak
+
+$\alpha_r$
+\pagebreak
+
+$\mu_m = \mu_c (1 - \alpha)^{-2.5 \mu^*}$
+\pagebreak
+
+$\mu^* = (\mu_d + 0.4 \mu_c)/(\mu_d + \mu_c)$
+\pagebreak
+
+$Re_m = Re \mu_c/\mu_m$
+\pagebreak
+
+\[    C_{d,vis} = \frac{24}{Re_m} (1 + 0.1 Re_m^{0.75})
+        \ (Re_m \le 1000), \quad 0.44 \ (Re_m > 1000),
+    \qquad
+    C_{d,cap} = \frac{8}{3} (1 - \alpha)^2,
+    \qquad
+    C_{d,dis} = \frac{2}{3} Eo^{1/2} E(F)^2,
+    \qquad
+    E(F) = \frac{1 + 17.67 F^{6/7}}{18.67 F},
+    \qquad
+    F = \frac{\mu_c}{\mu_m} (1 - \alpha)^{1/2}
+\]
+\pagebreak
+
+$\min(C_{d,dis}, C_{d,cap})$
+\pagebreak
+
+$C_{d,vis}$
+\pagebreak
+
+$C_d Re$
+\pagebreak
+
+$\mu_c$
+\pagebreak
+
+$1 - \alpha$
+\pagebreak
+
+$\mu_m$
+\pagebreak
+
+\[    C_d Re =
+    \max \left[
+        24 (1 + 0.15 Re^{0.687}), \; 0.44 \max(Re, Re_{res})
+    \right]
+\]
+\pagebreak
+
+$Re_{res}$
+\pagebreak
+
+$Re = 989$
+\pagebreak
+
+$I = \alpha_1/\max(\alpha_1 + \alpha_2,
+\alpha_r)$
+\pagebreak
+
+\[    K = \lambda |\nabla I|^2 \mu_I,
+    \qquad
+    \lambda = m Re_I + n \frac{\mu_{\alpha I}}{\mu_I},
+    \qquad
+    Re_I = \frac{\rho |U_1 - U_2|}{|\nabla I| \mu_I}
+\]
+\pagebreak
+
+$\mu_I = \mu_1 \mu_2/(\mu_1 + \mu_2)$
+\pagebreak
+
+$\mu_{\alpha I} =
+\alpha_1 \mu_1 \alpha_2 \mu_2/(\max(\alpha_1, \alpha_{r,1}) \mu_1 +
+\max(\alpha_2, \alpha_{r,2}) \mu_2)$
+\pagebreak
+
+$\rho$
+\pagebreak
+
+$\alpha_{r,i}$
+\pagebreak
+
+$|\nabla I|$
+\pagebreak
+
+$\alpha_r/L$
+\pagebreak
+
+\[    C_d Re = \max\left(24 (1 + 0.15 Re^{0.687}),\ 0.44 Re,\
+        \frac{8 Eo Re}{3 Eo + 12}\right)
+\]
+\pagebreak
+
+\[    C_d Re = \max\left(A \min(1 + 0.15 Re^{0.687}, 3),\
+        \frac{8 Eo Re}{3 Eo + 12}\right)
+\]
+\pagebreak
+
+\[    Ha = \frac{(k_2 c_B D)^{1/2}}{k_L},
+    \qquad
+    k_2 = A \exp\left(-\frac{T_a}{T}\right)
+\]
+\pagebreak
+
+$c_B = \rho_L Y_B/W_B$
+\pagebreak
+
+$k_L$
+\pagebreak
+
+\[    E = \frac{Ha}{\tanh Ha}
+\]
+\pagebreak
+
+\[    E = (1 + Ha^2)^{1/2}
+\]
+\pagebreak
+
+\[    P = G(\alpha_G) S, \qquad
+    S = \sum_i \frac{\alpha_i}{\alpha_G} K_i
+\]
+\pagebreak
+
+$\alpha_G$
+\pagebreak
+
+$\alpha_i$
+\pagebreak
+
+$K_i$
+\pagebreak
+
+$-(\alpha_i/\alpha_G) \nabla \cdot P$
+\pagebreak
+
+$G' S \nabla \alpha_G + G \nabla S$
+\pagebreak
+
+$K_i G(\alpha)$
+\pagebreak
+
+\[    K_i = 0.75\, C_{d,i} C_{dis} \rho_c |U_{r,i}|^2,
+    \qquad
+    G(\alpha) = \frac{\alpha^2}{2} - a \frac{\alpha^3}{3}
+        + b \frac{\alpha^4}{4}
+\]
+\pagebreak
+
+$U_{r,i}$
+\pagebreak
+
+$C_{d,i}$
+\pagebreak
+
+$G'(\alpha) K$
+\pagebreak
+
+$-G \nabla K$
+\pagebreak
+
+\[    H = \frac{Nu\, \kappa}{d}
+\]
+\pagebreak
+
+$2 \pi^2/3 = 6.58$
+\pagebreak
+
+$        Nu      $
+\pagebreak
+
+$        \kappa  $
+\pagebreak
+
+$K (T_c - T_d)$
+\pagebreak
+
+\[    K = \alpha_d K_i,
+    \qquad
+    K_i = \frac{6 H}{d}
+\]
+\pagebreak
+
+$1/H = 1/H_d + 1/H_c$
+\pagebreak
+
+\[    Nu = 2 + 0.6 Re^{1/2} Pr^{1/3},
+    \qquad
+    H = \frac{Nu\, \kappa_c}{d}
+\]
+\pagebreak
+
+$        Re      $
+\pagebreak
+
+$ \vert U_d - U_c \vert d/\nu_c $
+\pagebreak
+
+$        Pr      $
+\pagebreak
+
+$ C_{p,c} \rho_c \nu_c/\kappa_c $
+\pagebreak
+
+$        \kappa_c $
+\pagebreak
+
+$|\nabla \alpha_c|$
+\pagebreak
+
+\[    K = \frac{\alpha_d}{\max(\alpha_{p,d}, \alpha_{r,d})}
+        H |\nabla \alpha_c|
+\]
+\pagebreak
+
+$        \alpha_d     $
+\pagebreak
+
+$        \alpha_{p,d} $
+\pagebreak
+
+$        \alpha_{r,d} $
+\pagebreak
+
+$        \alpha_c     $
+\pagebreak
+
+$        H            $
+\pagebreak
+
+\[    \frac{1}{H} = \frac{1}{H_{outer}} + \frac{1}{H_{inner}}
+\]
+\pagebreak
+
+$c^*_L = k c_G$
+\pagebreak
+
+$k = c^*_L/c_G$
+\pagebreak
+
+$H^{cp} = c_L/p$
+\pagebreak
+
+$k = H^{cp} R T$
+\pagebreak
+
+$H^{cp}$
+\pagebreak
+
+\[    k(T) = k_{ref} \frac{T}{T_{ref}}
+        \exp\left(C \left(\frac{1}{T}
+      - \frac{1}{T_{ref}}\right)\right)
+\]
+\pagebreak
+
+$k_{ref}$
+\pagebreak
+
+$T_{ref}$
+\pagebreak
+
+$C = d \ln H^{cp}/d(1/T) = -\Delta_{sol} H/R$
+\pagebreak
+
+$c^*$
+\pagebreak
+
+\[    k = \frac{c^*_L}{c_G}
+\]
+\pagebreak
+
+\[    F = -\alpha_d C_l \rho_c (U_d - U_c) \times \nabla \times U_c
+\]
+\pagebreak
+
+$C_l$
+\pagebreak
+
+$        \alpha_d $
+\pagebreak
+
+$        \rho_c   $
+\pagebreak
+
+$        U_d      $
+\pagebreak
+
+$        U_c      $
+\pagebreak
+
+$Re \le 100$
+\pagebreak
+
+$0.005 < \beta < 0.4$
+\pagebreak
+
+\[    C_{l,S} = \frac{3.084}{\sqrt{Re_\omega}},
+    \qquad
+    \frac{C_l}{C_{l,S}} =
+    \left\{ \begin{array}{ll}
+        (1 - 0.3314 \sqrt{\beta}) e^{-Re/10} + 0.3314 \sqrt{\beta}
+            & Re \le 40 \\
+        0.0524 \sqrt{\beta Re} & Re > 40
+    \end{array} \right.
+\]
+\pagebreak
+
+$Re = |U_r| d/\nu_c$
+\pagebreak
+
+$Re_\omega = G d^2/\nu_c$
+\pagebreak
+
+$\beta = G d/(2 |U_r|)$
+\pagebreak
+
+$U_r$
+\pagebreak
+
+$G = |\nabla \times U_c|$
+\pagebreak
+
+\[    C_l =
+    \left\{ \begin{array}{ll}
+        \min(0.288 \tanh(0.121 Re), f(Eo_H)) & Eo_H < 4 \\
+        f(Eo_H)                              & 4 \le Eo_H < 10.7 \\
+        -0.288                               & Eo_H \ge 10.7
+    \end{array} \right.
+\]
+\pagebreak
+
+\[    f(Eo_H) = 0.0010422 Eo_H^3 - 0.0159 Eo_H^2 - 0.0204 Eo_H + 0.474
+\]
+\pagebreak
+
+$        Eo_H    $
+\pagebreak
+
+$ \vert \rho_c - \rho_d \vert g d_H^2/\sigma $
+\pagebreak
+
+$        d_H     $
+\pagebreak
+
+$ d/E^{1/3} $
+\pagebreak
+
+$        E       $
+\pagebreak
+
+$        \sigma  $
+\pagebreak
+
+\[    k_L = \frac{Sh\, D}{d}
+\]
+\pagebreak
+
+$        Sh      $
+\pagebreak
+
+$        D       $
+\pagebreak
+
+\[    Sh = 2 + 0.552 Re^{1/2} Sc^{1/3},
+    \qquad
+    k_L = \frac{Sh\, D_c}{d}
+\]
+\pagebreak
+
+$        Sc      $
+\pagebreak
+
+$ \nu_c/D_c $
+\pagebreak
+
+$        D_c     $
+\pagebreak
+
+$d/|U_d - U_c|$
+\pagebreak
+
+\[    k_L = 2 \left(\frac{D_c |U_d - U_c|}{\pi d}\right)^{1/2}
+\]
+\pagebreak
+
+$        U_d     $
+\pagebreak
+
+$        U_c     $
+\pagebreak
+
+$K (c^* - c)$
+\pagebreak
+
+\[    K = \alpha_d \frac{6 k_L}{d},
+    \qquad
+    \frac{1}{K} = \frac{1}{E K_L} + \frac{k}{K_G}
+\]
+\pagebreak
+
+$k = c_L/c_G$
+\pagebreak
+
+$E K_L$
+\pagebreak
+
+\[    K = \frac{\alpha_d}{\max(\alpha_{p,d}, \alpha_{r,d})}
+        k_L |\nabla \alpha_c|
+\]
+\pagebreak
+
+$        k_L          $
+\pagebreak
+
+\[    \frac{1}{K} = \frac{1}{E K_L} + \frac{k}{K_G}
+\]
+\pagebreak
+
+$K_L$
+\pagebreak
+
+$K_G$
+\pagebreak
+
+$6 k/d$
+\pagebreak
+
+$\alpha = \alpha_d \alpha_c/\max(\alpha_{p,c}, \alpha_{r,c})$
+\pagebreak
+
+$\alpha_c$
+\pagebreak
+
+$\alpha_{p,c}$
+\pagebreak
+
+$\alpha_{r,c}$
+\pagebreak
+
+$<u' u'>$
+\pagebreak
+
+$W = U_d - U_c$
+\pagebreak
+
+\[    T = T_\perp I + (T_\parallel - T_\perp) w w,
+    \qquad
+    w = \frac{W}{|W|}
+\]
+\pagebreak
+
+\[    \frac{k}{E} = 2 \epsilon_s
+      + 2.5 \epsilon_s \epsilon_g^3 \exp(-\epsilon_s Re_m^{1/2}),
+    \qquad
+    R = 2 \left(b + \frac{I}{3}\right) k,
+    \qquad
+    b_\parallel = \frac{c_1}{1 + c_2 e^{-c_3 Re_m}}
+        \exp\left(-\frac{c_4 \epsilon_s}{1 + c_5 e^{-c_6 Re_m}}\right)
+      = -2 b_\perp
+\]
+\pagebreak
+
+$E = |W|^2/2$
+\pagebreak
+
+$Re_m = \epsilon_g d |W|/\nu_c$
+\pagebreak
+
+$\epsilon_s$
+\pagebreak
+
+$\epsilon_g = 1 - \epsilon_s$
+\pagebreak
+
+$\alpha_i/\epsilon_s$
+\pagebreak
+
+$\epsilon_s \le 0.5$
+\pagebreak
+
+$1 \le Re_m < 100$
+\pagebreak
+
+\[    C_s = \min\left((1 - \alpha)^n + b, 1\right)
+\]
+\pagebreak
+
+\[    C_s = k f,
+    \qquad
+    f =
+    \left\{ \begin{array}{ll}
+        1         & f' \ge 1 \\
+        0.8 f'    & f' < 1
+    \end{array} \right.,
+    \qquad
+    f' = (1 - \alpha) \left[(1 - \alpha)^{25}
+       + \left(\frac{4.8 \alpha}{1 - \alpha}\right)^{25}\right]^{-2/25}
+\]
+\pagebreak
+
+\[    C_s = k \left[f^{n/2}
+        + \left(\frac{1 - \alpha}{\beta^2}\right)^{n/2}\right]^{2/n}
+\]
+\pagebreak
+
+$v_T \sqrt{(1 - \alpha)/C_s}$
+\pagebreak
+
+$v_T$
+\pagebreak
+
+$\beta v_T$
+\pagebreak
+
+$\beta$
+\pagebreak
+
+\[    C_s = (1 - \alpha) \left[(1 - \alpha)^{25}
+        + \left(\frac{4.8 \alpha}{1 - \alpha}\right)^{25}\right]^{-2/25}
+\]
+\pagebreak
+
+$1/(1 - \alpha)$
+\pagebreak
+
+$C_s^{-1/2}$
+\pagebreak
+
+\[    D = C_{TD} K_{drag} \frac{\nu_t}{Sc_t}
+        \left(\frac{1}{\alpha_d} + \frac{1}{\alpha_c}\right)
+\]
+\pagebreak
+
+$-D \nabla \alpha_d$
+\pagebreak
+
+$K_{drag}$
+\pagebreak
+
+$\nu_t$
+\pagebreak
+
+$Sc_t$
+\pagebreak
+
+$+D \nabla \alpha_d$
+\pagebreak
+
+\[    \log_{10} p_{sat} = A - \frac{B}{C + T}
+\]
+\pagebreak
+
+\[    T_{sat} = \frac{B}{A - \log_{10} p} - C
+\]
+\pagebreak
+
+$p_{sat}(T)$
+\pagebreak
+
+$T_{sat}(p)$
+\pagebreak
+
+$x_s p_{sat}$
+\pagebreak
+
+$x_s$
+\pagebreak
+
+$K (DU_c/Dt - DU_d/Dt)$
+\pagebreak
+
+\[    K = \alpha_d C_{vm} \rho_c
+\]
+\pagebreak
+
+$T_{sat} - T_L$
+\pagebreak
+
+\[    d = \min\left(\max\left(d_{ref}
+        \exp\left(-\frac{T_{sat} - T_L}{\Delta T_{ref}}\right),
+        d_{min}\right), d_{max}\right)
+\]
+\pagebreak
+
+$        T_{sat}       $
+\pagebreak
+
+$        T_L           $
+\pagebreak
+
+$        d_{ref}       $
+\pagebreak
+
+$        \Delta T_{ref} $
+\pagebreak
+
+$        d_{min}, d_{max} $
+\pagebreak
+
+\[    f = \sqrt{\frac{4 g (\rho_L - \rho_V)}{3 d \rho_L}}
+\]
+\pagebreak
+
+$q_w$
+\pagebreak
+
+\[    f_L =
+    \left\{ \begin{array}{ll}
+        1 - 0.5 \exp(-20 (\alpha - 0.2)) & \alpha \ge 0.2 \\
+        0.5 (\alpha/0.2)^4               & \alpha < 0.2
+    \end{array} \right.
+\]
+\pagebreak
+
+$f_L$
+\pagebreak
+
+$(1 - f_L) h_G (T - T_G)$
+\pagebreak
+
+\[    r(T) = f_L \left[A_1 h_c (T - T_c) + A_2 h_q \max(T - T_c, 0)
+      + A_{2e} \frac{d \rho_v f L}{6}\right]
+      + (1 - f_L) h_G (T - T_G) - q_w
+\]
+\pagebreak
+
+$A_2 = \min(\pi d^2 N A_l/4, 1)$
+\pagebreak
+
+$A_{2e} = \min(\pi d^2 N
+A_l/4, 5)$
+\pagebreak
+
+$A_1 = \max(1 - A_2, 10^{-4})$
+\pagebreak
+
+$A_l = 4.8
+\exp(-Ja/80)$
+\pagebreak
+
+$h_q = 2 \kappa_L f
+\sqrt{t_w/(\pi a_L)}$
+\pagebreak
+
+$t_w = 0.8/f$
+\pagebreak
+
+$h_c$
+\pagebreak
+
+$T_c$
+\pagebreak
+
+$T_G$
+\pagebreak
+
+$h_G$
+\pagebreak
+
+$\kappa_L$
+\pagebreak
+
+$a_L$
+\pagebreak
+
+$Ja = \rho_L C_{p,L} (T_{sat} - T_c)/(\rho_v L)$
+\pagebreak
+
+\[    N = C_n N_{ref}
+        \left(\frac{T_w - T_{sat}}{\Delta T_{ref}}\right)^{m}
+\]
+\pagebreak
+
+$(210 (T_w - T_{sat}))^{1.805}$
+\pagebreak
+
+$C_n = 0.8$
+\pagebreak
+
+$        T_w            $
+\pagebreak
+
+$        T_{sat}        $
+\pagebreak
+
+$        N_{ref}        $
+\pagebreak
+
+$        m              $
+\pagebreak
+
+$        C_n            $
+\pagebreak
+
+$T_w - T_{sat}$
+\pagebreak
+
+\[    F_i = \max\left(0, \frac{C_{w1}}{d} + \frac{C_{w2}}{y}\right)
+        \rho_c |U_r - (U_r \cdot n) n|^2 n
+\]
+\pagebreak
+
+$C_{w1}$
+\pagebreak
+
+$-C_{w2} d/C_{w1}$
+\pagebreak
+
+$        U_r     $
+\pagebreak
+
+$        \rho_c  $
+\pagebreak
+
+\[    F_i = C_w(Eo) \frac{d}{2}
+        \left(\frac{1}{y^2} - \frac{1}{(D - y)^2}\right)
+        \rho_c |U_r - (U_r \cdot n) n|^2 n,
+    \qquad
+    C_w =
+    \left\{ \begin{array}{ll}
+        0                          & Eo < 1 \\
+        \exp(-0.933 Eo + 0.179)    & 1 \le Eo < 5 \\
+        0.00599 Eo - 0.0187        & 5 \le Eo < 33 \\
+        0.179                      & Eo \ge 33
+    \end{array} \right.
+\]
+\pagebreak
+
+\[    F = -\alpha_d F_i
+\]
+\pagebreak
+
+$F_i$
+\pagebreak
+
+$F_i \cdot n$
+\pagebreak
+
+\[    \frac{\partial (\rho m)}{\partial t}
+  + \nabla \cdot (\rho \mathbf{U} m)
+  = \nabla \cdot (\rho \Gamma \nabla m) + \rho S,
+\]
+\pagebreak
+
+$1/\rho = \sum_i w_i/\rho_i$
+\pagebreak
+
+\[    \mathcal{D}_k = \nabla \cdot \left( \Gamma_l
+        \nabla m_k \right)
+\]
+\pagebreak
+
+$        \mathcal{D}_k       $
+\pagebreak
+
+$        m_k                 $
+\pagebreak
+
+$        \Gamma_l            $
+\pagebreak
+
+\[    \mathcal{D}_k = \nabla \cdot \left[ \left( \Gamma_l
+        + \frac{\nu_t}{Sc_t} \right) \nabla m_k \right]
+\]
+\pagebreak
+
+$        Sc_t                $
+\pagebreak
+
+$        \nu_t               $
+\pagebreak
+
+$(1 + C_{mixing}) C_\phi \varepsilon/(2 k)$
+\pagebreak
+
+$\phi (1 - \phi)$
+\pagebreak
+
+$C_{mixing} C_\phi \varepsilon/k$
+\pagebreak
+
+$C_\phi \varepsilon/k$
+\pagebreak
+
+$C_{mixing}$
+\pagebreak
+
+$C_\phi \varepsilon/(2 k)$
+\pagebreak
+
+$\mathbf{k}$
+\pagebreak
+
+\[    S_{\mathbf{k}} = - \frac{C_\phi}{2} \frac{\varepsilon}{k}
+        \sum_i k_i
+        \left(
+            m_{\mathbf{k}}
+          - \langle \phi_i \rangle m_{\mathbf{k} - \mathbf{e}_i}
+        \right),
+\]
+\pagebreak
+
+\[    c_{ij} = \frac{\rho_i Y_{ij}}{W_j},
+\]
+\pagebreak
+
+$T_i$
+\pagebreak
+
+$\rho_i$
+\pagebreak
+
+$(p, T_i, Y_i)$
+\pagebreak
+
+\[    \min_z |z|^2
+    \quad \mathrm{with} \quad
+    Y_j + \sum_k B_{kj} z_k \ge 0,
+\]
+\pagebreak
+
+$B_k$
+\pagebreak
+
+\[    \frac{1}{\rho} = \frac{\sum_i w_i/\rho_i}{\sum_i w_i},
+\]
+\pagebreak
+
+$w_i$
+\pagebreak
+
+$\xi_i$
+\pagebreak
+
+$Y_i$
+\pagebreak
+
+\[    \frac{d \langle \xi^k Y_j \rangle}{dt}
+  = \sum_i w_i \xi_i^k \, \dot\omega_j(Y_i, T_i, p),
+\]
+\pagebreak
+
+$\dot\omega_j$
+\pagebreak
+
+\[    \frac{\partial m}{\partial t} + \nabla \cdot (U m) = 0,
+\]
+\pagebreak
+
+\[    J =
+    \left[ \begin{array}{cccc}
+        \alpha_0    & \sqrt{\beta_1} &                &        \\
+        \sqrt{\beta_1} & \alpha_1    & \sqrt{\beta_2} &        \\
+                    & \ddots         & \ddots         & \ddots \\
+    \end{array} \right]
+\]
+\pagebreak
+
+$ w_i = m_0 q_{0i}^2 $
+\pagebreak
+
+$ q_{0i} $
+\pagebreak
+
+$c_{20} \le$
+\pagebreak
+
+$m_{20}/m_{00}$
+\pagebreak
+
+\[      b_i = \left( \frac{i}{l} \right)^\nu b_l
+\]
+\pagebreak
+
+\[      \zeta_{2k-1} = \frac{k + \alpha}{\beta}, \quad
+      \zeta_{2k} = \frac{k}{\beta}
+\]
+\pagebreak
+
+\[      \zeta_{2k-1} = e^\mu \eta^{4k-3}, \quad
+      \zeta_{2k} = e^\mu \eta^{2k-1} (\eta^{2k} - 1)
+\]
+\pagebreak
+
+\[      p_{2k-1} = \frac{\beta + k}{2k + \alpha + \beta}, \quad
+      p_{2k} = \frac{k}{2k + 1 + \alpha + \beta}
+\]
+\pagebreak
+
+$q = c_3/c_2^{3/2}$
+\pagebreak
+
+$\eta = c_4/c_2^2$
+\pagebreak
+
+$c_k$
+\pagebreak
+
+$c_2$
+\pagebreak
+
+$c_2 \le$
+\pagebreak
+
+$m_2/m_0$
+\pagebreak
+
+\[    \zeta_0 = \alpha_0, \quad
+    \zeta_{2j-1} = \frac{\beta_j}{\zeta_{2j-2}}, \quad
+    \zeta_{2j} = \alpha_j - \zeta_{2j-1}
+\]
+\pagebreak
+
+\[    \langle m \rangle = p_1 m_1 + p_2 m_2, \quad
+    \langle \xi m \rangle = p_1 \xi_1 m_1 + p_2 \xi_2 m_2
+\]
+\pagebreak
+
+$r_{ij} = n_i n_j K_a(d_i, d_j, U_i - U_j)$
+\pagebreak
+
+$m_i + m_j$
+\pagebreak
+
+\[    \phi_{ij} = \frac{m_i \phi_i + m_j \phi_j}{m_i + m_j},
+\]
+\pagebreak
+
+\[    S = c \left[ \sum_{i \le j} \frac{r_{ij} + r_{ji}}{2 (1 + \delta_{ij})}
+        x_{ij}^{k + q} \phi_{ij}^l
+      - \sum_i \sum_j r_{ij} x_i^{k + q} \phi_i^l \right],
+\]
+\pagebreak
+
+\[    K_a = \frac{2 \kappa T}{3 \mu} \frac{(\xi_i + \xi_j)^2}{\xi_i \xi_j}
+\]
+\pagebreak
+
+$        T           $
+\pagebreak
+
+$        \kappa      $
+\pagebreak
+
+$        \mu         $
+\pagebreak
+
+$        \xi_i       $
+\pagebreak
+
+$        \xi_j       $
+\pagebreak
+
+\[    P_c = \exp\left[
+        - C_2 \frac{\mu_c \rho_c \epsilon_c}{\sigma^2 (1 + \alpha_d)^3}
+          \left(
+              \frac{v_i^{1/3} v_j^{1/3}}{v_i^{1/3} + v_j^{1/3}}
+          \right)^4
+    \right]
+\]
+\pagebreak
+
+$v = \pi d^3/6$
+\pagebreak
+
+$\alpha_d = 1 - \alpha_c$
+\pagebreak
+
+$        C_2         $
+\pagebreak
+
+$        \mu_c       $
+\pagebreak
+
+$        \rho_c      $
+\pagebreak
+
+$        \epsilon_c  $
+\pagebreak
+
+$        \sigma      $
+\pagebreak
+
+$        \alpha_d    $
+\pagebreak
+
+\[    P_c = \min\left(\frac{u_{crit}}{u'}, 1\right)
+        \exp\left[
+            - \left(\frac{\alpha_{max}^{1/3}}{\alpha^{1/3}} - 1\right)^2
+        \right],
+\]
+\pagebreak
+
+$u'$
+\pagebreak
+
+$u_{crit}$
+\pagebreak
+
+$\alpha_{max}$
+\pagebreak
+
+$\alpha = 1 - \alpha_c$
+\pagebreak
+
+\[    P_c = \exp\left[
+        - C_1
+          \frac{\left[0.75 (1 + \xi^2)(1 + \xi^3)\right]^{1/2}}
+               {(\rho_d/\rho_c + C_{vm})^{1/2} (1 + \xi)^3}
+          \left(\frac{\rho_c d_i u_{ij}^2}{\sigma}\right)^{1/2}
+    \right],
+\]
+\pagebreak
+
+$\xi = d_i/d_j$
+\pagebreak
+
+$u_{ij} = \sqrt{\beta} \epsilon_c^{1/3} (d_i^{2/3} +
+d_j^{2/3})^{1/2}$
+\pagebreak
+
+$\epsilon_c$
+\pagebreak
+
+$\rho_d$
+\pagebreak
+
+$h_0$
+\pagebreak
+
+$h_f$
+\pagebreak
+
+$t_{ij}$
+\pagebreak
+
+$\tau_{ij}$
+\pagebreak
+
+\[    P_c = \exp\left(-\frac{t_{ij}}{\tau_{ij}}\right),
+    \quad
+    t_{ij} = \left(\frac{r_{ij}^3 \rho_c}{16 \sigma}\right)^{1/2}
+        \ln\frac{h_0}{h_f},
+    \quad
+    \tau_{ij} = \frac{r_{ij}^{2/3}}{\epsilon_c^{1/3}}
+\]
+\pagebreak
+
+$r_{ij} = (1/d_i + 1/d_j)^{-1}$
+\pagebreak
+
+$        h_0         $
+\pagebreak
+
+$        h_f         $
+\pagebreak
+
+\[    \omega = C_1 \left(v_i^{2/3} + v_j^{2/3}\right)
+        \left(v_i^{2/9} + v_j^{2/9}\right)^{1/2}
+        \frac{\epsilon_c^{1/3}}{1 + \alpha_d},
+\]
+\pagebreak
+
+\[    \omega = \frac{\pi}{4} (d_i + d_j)^2 u',
+    \quad
+    u' = \max\left(
+        \sqrt{2} \epsilon_c^{1/3} (d_i^{2/3} + d_j^{2/3})^{1/2},
+        |U_i - U_j|
+    \right)
+\]
+\pagebreak
+
+$        U_i         $
+\pagebreak
+
+\[    \omega = \frac{\pi}{4}(d_i + d_j)^2 u_{rel},
+    \quad
+    u_{rel} = \sqrt{\beta} \epsilon_f^{1/3}(d_i^{2/3} + d_j^{2/3})^{1/2}
+\]
+\pagebreak
+
+$\sqrt{\beta} (\epsilon_f d)^{1/3}$
+\pagebreak
+
+$        \epsilon_f  $
+\pagebreak
+
+$        d_i         $
+\pagebreak
+
+$        d_j         $
+\pagebreak
+
+$        \beta       $
+\pagebreak
+
+\[    \omega = C_1 \pi (d_i + d_j)^2 \epsilon_c^{1/3}
+        \left(d_i^{2/3} + d_j^{2/3}\right)^{1/2}
+      + \frac{\pi}{4} (d_i + d_j)^2 |u_{r,i} - u_{r,j}|
+      + \frac{1}{6} (d_i + d_j)^3 \dot\gamma_c,
+    \quad
+    u_r = \left(\frac{2.14 \sigma}{\rho_c d} + 0.505 |g| d\right)^{1/2},
+\]
+\pagebreak
+
+$d_i$
+\pagebreak
+
+$\dot\gamma_c = \sqrt{2} |\mathrm{symm}(\nabla U_c)|$
+\pagebreak
+
+$(\nu_c^3/\epsilon_c)^{1/4}$
+\pagebreak
+
+\[    \omega = C (d_i + d_j)^3 \sqrt{\frac{\epsilon_c}{\nu_c}},
+\]
+\pagebreak
+
+$C = (8\pi/15)^{1/2}/8 = 0.1618$
+\pagebreak
+
+\[    \omega = \frac{\pi}{4} \left( d_i + d_j \right)^2 |U_i - U_j|
+\]
+\pagebreak
+
+$        U_j         $
+\pagebreak
+
+\[    \omega = \sum_k \omega_k
+\]
+\pagebreak
+
+$        \omega_k     $
+\pagebreak
+
+$(\xi_i + \xi_j)$
+\pagebreak
+
+\[    K_a = C_a \, \omega(d_i, d_j, U_r) \, P_c(d_i, d_j, U_r)
+\]
+\pagebreak
+
+$C_a$
+\pagebreak
+
+\[    K_a = C_a
+\]
+\pagebreak
+
+$        C_a         $
+\pagebreak
+
+\[    K_a = C_a (\xi_i + \xi_j)^2 |\xi_i^2 - \xi_j^2|
+\]
+\pagebreak
+
+\[    K_a = C_a (\xi_i + \xi_j)^3
+\]
+\pagebreak
+
+\[    K_a = C_a (\xi_i^3 + \xi_j^3)
+\]
+\pagebreak
+
+\[    K_a = \frac{2 \kappa T}{3 \mu} \frac{(\xi_i + \xi_j)^2}{\xi_i \xi_j}
+        + \frac{4}{3} (\xi_i + \xi_j)^3
+        \sqrt{\frac{3 \pi \varepsilon}{10 \nu}}
+\]
+\pagebreak
+
+$        \varepsilon $
+\pagebreak
+
+$        \nu         $
+\pagebreak
+
+$\sqrt{\epsilon/15\nu}\exp(-\sigma/\tau)$
+\pagebreak
+
+$\tau = \mu
+\sqrt{\epsilon/\nu}$
+\pagebreak
+
+$(x/d_p)^{d_f - 3}$
+\pagebreak
+
+$d_f$
+\pagebreak
+
+\[    S = \sum_i \frac{w_i}{x_i^q} K_b(x_i, d_i)
+        \left[ \bar{b}_{k + q}(x_i) - x_i^{k + q} \right],
+\]
+\pagebreak
+
+\[    K_b = C_b \quad \mathrm{for} \quad \xi \ge \xi_{min},
+\]
+\pagebreak
+
+$C_b$
+\pagebreak
+
+$\xi_{min}$
+\pagebreak
+
+\[    K_b = C_b \exp\left(c \, d^3\right)
+    \quad \mathrm{for} \quad \xi \ge \xi_{min},
+\]
+\pagebreak
+
+$\xi$
+\pagebreak
+
+\[    K_b = C_1 \epsilon_c^{1/3}
+        \mathrm{erfc}\left(
+            \sqrt{
+                C_2 \frac{\sigma}{\rho_c \epsilon_c^{2/3} d^{5/3}}
+              + C_3 \frac{\mu_c}
+                    {\sqrt{\rho_c \rho_d}\, \epsilon_c^{1/3} d^{4/3}}
+            }
+        \right),
+\]
+\pagebreak
+
+\[    K_b(d) = \frac{1}{2} \int_0^1 \omega(d, f) \, \mathrm{d}f
+\]
+\pagebreak
+
+\[    \omega(d, f) = C_4 (1 - \alpha_d)
+        \left(\frac{\varepsilon}{d^2}\right)^{1/3}
+        \int_{\xi_{min}}^{1}
+        \frac{(1 + \xi)^2}{\xi^{11/3}}
+        \exp\left(
+          - \frac{12 c_f \sigma}
+                 {\beta \rho_c \varepsilon^{2/3} d^{5/3} \xi^{11/3}}
+        \right)
+        \mathrm{d}\xi
+\]
+\pagebreak
+
+$ c_f = f^{2/3} + (1 - f)^{2/3} - 1 $
+\pagebreak
+
+$ \xi_{min} = C_\eta (\nu_c^3/\varepsilon)^{1/4}/d $
+\pagebreak
+
+$ 1 - \alpha_d $
+\pagebreak
+
+$ \xi_{min} \ge 1 $
+\pagebreak
+
+$ C_4 $
+\pagebreak
+
+$ \beta $
+\pagebreak
+
+$ \lambda_{min}/\eta $
+\pagebreak
+
+$ \beta = 8 \bar{\beta}/(3\pi) $
+\pagebreak
+
+$ \bar{\beta} = 2.41 $
+\pagebreak
+
+\[    \frac{\omega(d, f)}{1 - \alpha_d} =
+        C_4 \left(\frac{\varepsilon}{d^2}\right)^{1/3}
+        \int_{\xi_{min}}^{1} \frac{(1 + \xi)^2}{\xi^{11/3}}
+        \exp\left(- \frac{c_f B}{\xi^{11/3}}\right) \mathrm{d}\xi,
+    \qquad
+    K_b = \frac{1}{2} \int_0^1 \omega \, \mathrm{d}f,
+    \qquad
+    h = \frac{2 \, \omega}{\int_0^1 \omega \, \mathrm{d}f},
+\]
+\pagebreak
+
+$ B = 12 \sigma/(\beta \rho_c \varepsilon^{2/3} d^{5/3}) $
+\pagebreak
+
+$ \xi $
+\pagebreak
+
+$ \varepsilon $
+\pagebreak
+
+$ \rho_c $
+\pagebreak
+
+$ \nu_c $
+\pagebreak
+
+$ \sigma $
+\pagebreak
+
+$ \alpha_d $
+\pagebreak
+
+$ C_\eta $
+\pagebreak
+
+\[    K_b = C_b \, d^p \quad \mathrm{for} \quad \xi \ge \xi_{min},
+\]
+\pagebreak
+
+\[    K_b = C_b \, \varepsilon^{a} \, \nu^{b} \, \xi^{c}
+\]
+\pagebreak
+
+$ C_b \xi/(\eta \tau_\eta) $
+\pagebreak
+
+$        C_b         $
+\pagebreak
+
+$                       units that make $
+\pagebreak
+
+$ a rate [1/s]$
+\pagebreak
+
+$        a, b, c     $
+\pagebreak
+
+$                       [m2/s3]$
+\pagebreak
+
+$                       $
+\pagebreak
+
+$ [m2/s]$
+\pagebreak
+
+$        \xi         $
+\pagebreak
+
+$        \eta        $
+\pagebreak
+
+$ (\nu^3/\varepsilon)^{1/4} $
+\pagebreak
+
+$        \tau_\eta   $
+\pagebreak
+
+$ (\nu/\varepsilon)^{1/2} $
+\pagebreak
+
+$\tau$
+\pagebreak
+
+$\Delta t$
+\pagebreak
+
+$m^*$
+\pagebreak
+
+\[    m^{n+1} = \frac{m^* + r m_{eq}}{1 + r}, \quad r = \Delta t/\tau
+\]
+\pagebreak
+
+$m_{eq}$
+\pagebreak
+
+$m^{n+1}$
+\pagebreak
+
+$r$
+\pagebreak
+
+$i$
+\pagebreak
+
+$j$
+\pagebreak
+
+\[    \kappa_{ij} = \frac{24 g_{ij} \alpha_j \chi_{ij}^3 E_{ij}^{1/2}}
+        {\sqrt{2 \pi} d_{ij}},
+    \quad
+    E_{ij} = \Theta_i + \Theta_j + \frac{1}{n_D} |U_i - U_j|^2
+\]
+\pagebreak
+
+$d_{ij} = (d_i + d_j)/2$
+\pagebreak
+
+$\chi_{ij} = d_{ij}/d_j$
+\pagebreak
+
+$\alpha_j$
+\pagebreak
+
+$\Theta_i$
+\pagebreak
+
+$U_i$
+\pagebreak
+
+$n_D$
+\pagebreak
+
+$n_D = 3$
+\pagebreak
+
+\[    G_{m,l} = 3 g_0 \sum_a \sum_b n_a n_b
+    I^{(m)}_l(\omega, v_a, v_a - v_b)
+\]
+\pagebreak
+
+\[    C^{(1)}_l = 3 g_0 \sum_m \int \int I^{(m)}_l(\omega, v_1, v_1 - v_2)
+    \left(
+        f(v_2) \frac{\partial f(v_1)}{\partial x_m}
+      - f(v_1) \frac{\partial f(v_2)}{\partial x_m}
+    \right) dv_2 dv_1
+\]
+\pagebreak
+
+\[    \phi_{G,l} = \frac{3 g_{0,f}}{2}
+    \left(
+        \sum_{a \in O} \sum_{b \in N} + \sum_{a \in N} \sum_{b \in O}
+    \right)
+    n_a n_b S_m I^{(m)}_l(\omega, v_a, v_a - v_b)
+  - \frac{a_f |S|}{2} (M_{l,N} - M_{l,O})
+\]
+\pagebreak
+
+$\alpha \Theta Z$
+\pagebreak
+
+$Z = 1 + 4 \omega g_0 \alpha$
+\pagebreak
+
+\[    a^2 = \Theta
+    \left[
+        \frac{d (\alpha Z)}{d \alpha} - 1 + \frac{2}{n_D} (Z^2 - 1)
+    \right]
+\]
+\pagebreak
+
+$g_0 \alpha$
+\pagebreak
+
+$a_f$
+\pagebreak
+
+$(g^2 + 2 g_1^2) g_2 v_2$
+\pagebreak
+
+$I^{(1)}_{120}$
+\pagebreak
+
+$-4 \omega^2/35$
+\pagebreak
+
+$\alpha_f = 0.49$
+\pagebreak
+
+\[    g_0 = \frac{2 - \alpha}{2 (1 - \alpha)^3}
+\]
+\pagebreak
+
+\[    g_0 = g_0(\alpha_f) \frac{\alpha_c - \alpha_f}{\alpha_c - \alpha}
+\]
+\pagebreak
+
+$\alpha_c = 0.64$
+\pagebreak
+
+$d_j$
+\pagebreak
+
+\[    g_{ij} = \frac{1}{1 - \alpha}
+      + \left(g_0 - \frac{1}{1 - \alpha}\right)
+        \frac{2 d_i d_j}{(d_i + d_j) d_{32}}
+\]
+\pagebreak
+
+$d_{32} = \langle d^3 \rangle/\langle d^2 \rangle$
+\pagebreak
+
+$g_0$
+\pagebreak
+
+$e$
+\pagebreak
+
+\[    \boldsymbol{\lambda} = a_1 \Theta \mathbf{I}
+      + b_1 \boldsymbol{\sigma}, \quad
+    a_1 = \gamma \omega^2, \quad
+    b_1 = a_1 - 2 \gamma \omega + 1
+\]
+\pagebreak
+
+$\omega = (1 + e)/2$
+\pagebreak
+
+$\gamma = 1 - b$
+\pagebreak
+
+$\boldsymbol{\sigma}$
+\pagebreak
+
+$\Theta$
+\pagebreak
+
+$\boldsymbol{\lambda}$
+\pagebreak
+
+$b \le 1$
+\pagebreak
+
+$a_1 + n_D b_1 \ge 0$
+\pagebreak
+
+\[    \tau = \frac{\zeta \sqrt{\pi} d}{12 g_0 \alpha \sqrt{\Theta}}
+\]
+\pagebreak
+
+$r = \Delta t/\tau$
+\pagebreak
+
+\[    \Theta^{n+1} = \frac{\Theta^*}{1 + r (1 - a_1 - b_1)}, \quad
+    \boldsymbol{\sigma}^{n+1} =
+    \frac{\boldsymbol{\sigma}^* + r a_1 \Theta^{n+1} \mathbf{I}}
+    {1 + r (1 - b_1)}
+\]
+\pagebreak
+
+\[    \overline{b}_k = \xi_0^k + (\xi^3 - \xi_0^3)^{k/3}
+\]
+\pagebreak
+
+$\xi_0^k + (\xi - \xi_0)^k$
+\pagebreak
+
+$        k           $
+\pagebreak
+
+$        \xi_0       $
+\pagebreak
+
+$        d_0         $
+\pagebreak
+
+$\xi (d_0/d)^3$
+\pagebreak
+
+$\xi_0 = \pi d_0^3/6$
+\pagebreak
+
+\[    \overline{b}_k = \left( \frac{d}{d_0} \right)^3 \xi_0^k,
+\]
+\pagebreak
+
+$        d           $
+\pagebreak
+
+$\overline{b}_k = \xi^k$
+\pagebreak
+
+\[    h(f; d) = \frac{2 \, \omega(d, f)}
+                   {\int_0^1 \omega(d, f) \, \mathrm{d}f},
+\]
+\pagebreak
+
+$ \omega(d, f) $
+\pagebreak
+
+\[    \overline{b}_k = \xi^k \int_0^1 f^{k/3} h(f; d) \, \mathrm{d}f
+\]
+\pagebreak
+
+$ f^k $
+\pagebreak
+
+$ f^{k/3} $
+\pagebreak
+
+$ \overline{b}_0 = 2 $
+\pagebreak
+
+\[    \overline{b}_k = \frac{4^{k/3} + 1}{5^{k/3}} \xi^k
+\]
+\pagebreak
+
+\[    \overline{b}_k = 2^{(3-k)/3} \xi^k
+\]
+\pagebreak
+
+\[    \overline{b}_k = \frac{6}{k + 3} \xi^k
+\]
+\pagebreak
+
+\[    \mathcal{D}_k = \nabla \cdot \left[ \left( \Gamma_l
+        + \frac{\mu_t}{Sc_t} \right) \nabla m_k \right]
+\]
+\pagebreak
+
+$        \mu_t               $
+\pagebreak
+
+\[    \frac{d \langle \xi m \rangle}{dt} =
+    C_\phi \frac{\varepsilon}{k}
+    \left(
+        \langle \xi \rangle \langle m \rangle
+      - \langle \xi m \rangle
+    \right)
+\]
+\pagebreak
+
+\[    \frac{d d}{d t} = C_g,
+\]
+\pagebreak
+
+\[    \frac{d d}{d t} = \frac{C_g}{d},
+\]
+\pagebreak
+
+\[    S = \sum_i \frac{w_i}{x_i^q} (k + q) x_i^{k + q - 1}
+        \frac{d x_i}{d t},
+\]
+\pagebreak
+
+\[    \frac{d d}{d t} = C_g d,
+\]
+\pagebreak
+
+\[    \frac{d v}{d t} = -E_v v,
+    \qquad
+    \frac{d d}{d t} = \frac{2}{\pi d^2} \frac{d v}{d t}
+      = -\frac{E_v d}{3},
+\]
+\pagebreak
+
+$        E_v         $
+\pagebreak
+
+$        v           $
+\pagebreak
+
+\[    \frac{d v}{d t} = -\frac{E_v}{2}
+        \left( \frac{3 v}{4 \pi} \right)^{1/3} = -\frac{E_v d}{4},
+    \qquad
+    \frac{d d}{d t} = \frac{2}{\pi d^2} \frac{d v}{d t}
+      = -\frac{E_v}{2 \pi d},
+\]
+\pagebreak
+
+\[    s_k(x) = c \, x^{k + q},
+\]
+\pagebreak
+
+\[    \mathrm{diag}(1/w) V^{-1},
+\]
+\pagebreak
+
+$ U^{(0)} = U^n $
+\pagebreak
+
+\[    U^{(i+1)} = \sum_{j \le i} c_{ij} U^{(j)}
+      + \Delta t \sum_{j \le i} f_{ij} L(U^{(j)}),
+    \qquad U^{n+1} = U^{(s)}
+\]
+\pagebreak
+
+\[    U^{(1)} = U^n + \Delta t L(U^n),
+    \qquad
+    U^{n+1} = \frac{1}{2} U^n + \frac{1}{2} U^{(1)}
+      + \frac{1}{2} \Delta t L(U^{(1)})
+\]
+\pagebreak
+
+\[    U^{(1)} = U^n + \frac{\Delta t}{2} L(U^n),
+    \quad
+    U^{(2)} = U^n + \frac{\Delta t}{2} L(U^{(1)}),
+    \quad
+    U^{(3)} = U^n + \Delta t L(U^{(2)})
+\]
+\pagebreak
+
+\[    U^{n+1} = U^n + \frac{\Delta t}{6}
+    \left[
+        L(U^n) + 2 L(U^{(1)}) + 2 L(U^{(2)}) + L(U^{(3)})
+    \right]
+\]
+\pagebreak
+
+$ M_L = \mathbf{u}_L \cdot
+\mathbf{n}/a_L $
+\pagebreak
+
+$ M_R = \mathbf{u}_R \cdot
+\mathbf{n}/a_R $
+\pagebreak
+
+$ |M| < 1 $
+\pagebreak
+
+\[    M^\pm(M) = \pm \frac{(M \pm 1)^2}{4}, \qquad
+    P^\pm(M) = \frac{(M \pm 1)^2 (2 \mp M)}{4},
+\]
+\pagebreak
+
+$ |M| \geq 1 $
+\pagebreak
+
+$ M^\pm = (M \pm |M|)/2 $
+\pagebreak
+
+$ P^\pm = (1 \pm \mathrm{sign}\,M)/2 $
+\pagebreak
+
+$ m = M^+(M_L) + M^-(M_R) $
+\pagebreak
+
+$ m \geq 0 $
+\pagebreak
+
+\[    \mathbf{F} = m
+    \left(\rho a, \rho a \mathbf{u}, \rho a H\right)_{L/R}
+  + \left(0, p_{1/2} \mathbf{n}, 0\right), \qquad
+    p_{1/2} = P^+(M_L) p_L + P^-(M_R) p_R.
+\]
+\pagebreak
+
+$ a_{1/2} = \sqrt{a_L a_R} $
+\pagebreak
+
+$ M_{L,R} =
+\mathbf{u}_{L,R} \cdot \mathbf{n}/a_{1/2} $
+\pagebreak
+
+\[    \mathcal{M}^\pm(M) = \pm \frac{(M \pm 1)^2}{4}
+      \pm \beta (M^2 - 1)^2, \qquad
+    \mathcal{P}^\pm(M) = \frac{(M \pm 1)^2 (2 \mp M)}{4}
+      \pm \alpha M (M^2 - 1)^2,
+\]
+\pagebreak
+
+$ \alpha = 3/16 $
+\pagebreak
+
+$ \beta = 1/8 $
+\pagebreak
+
+$ \mathcal{M}^\pm = (M \pm |M|)/2 $
+\pagebreak
+
+$ \mathcal{P}^\pm = (1 \pm \mathrm{sign}\,M)/2 $
+\pagebreak
+
+$ m = \mathcal{M}^+(M_L) + \mathcal{M}^-(M_R) $
+\pagebreak
+
+$ m^\pm = (m \pm |m|)/2 $
+\pagebreak
+
+\[    \mathbf{F} = a_{1/2} \left(m^+ \Phi_L + m^- \Phi_R\right)
+  + \left(0, p_{1/2} \mathbf{n}, 0\right), \qquad
+    p_{1/2} = \mathcal{P}^+(M_L) p_L + \mathcal{P}^-(M_R) p_R,
+\]
+\pagebreak
+
+$ \Phi = (\rho, \rho \mathbf{u}, \rho H) $
+\pagebreak
+
+$ a_{1/2} $
+\pagebreak
+
+$ w_{L,R} = \sqrt{\rho_{L,R}}/(\sqrt{\rho_L} + \sqrt{\rho_R})
+$
+\pagebreak
+
+$ \tilde{\rho} = \sqrt{\rho_L \rho_R} $
+\pagebreak
+
+$ \tilde{\mathbf{u}} $
+\pagebreak
+
+$ \tilde{H} $
+\pagebreak
+
+$ \tilde{\gamma} $
+\pagebreak
+
+$ \gamma $
+\pagebreak
+
+\[    \tilde{a}^2 = (\tilde{\gamma} - 1)
+    \left(\tilde{H}_g - \frac{|\tilde{\mathbf{u}}|^2}{2}\right),
+\]
+\pagebreak
+
+$ \tilde{H}_g $
+\pagebreak
+
+$ H_g = \gamma p/((\gamma - 1) \rho) + |\mathbf{u}|^2/2 $
+\pagebreak
+
+$ H $
+\pagebreak
+
+$ \gamma = C_p/C_v $
+\pagebreak
+
+$ \tilde{u}_n = \tilde{\mathbf{u}} \cdot \mathbf{n} $
+\pagebreak
+
+$ \Delta(\cdot) = (\cdot)_R - (\cdot)_L $
+\pagebreak
+
+\[    \mathbf{F} = \frac{1}{2}\left(\mathbf{F}_L + \mathbf{F}_R\right)
+  - \frac{1}{2} \sum_k |\lambda_k| \alpha_k \mathbf{K}_k,
+\]
+\pagebreak
+
+\[    \begin{array}{llll}
+    \lambda_1 = \tilde{u}_n - \tilde{a}, &
+    \alpha_1 = (\Delta p - \tilde{\rho} \tilde{a} \Delta u_n)
+        /(2 \tilde{a}^2), &
+    \mathbf{K}_1 = (1, \tilde{\mathbf{u}} - \tilde{a} \mathbf{n},
+        \tilde{H} - \tilde{u}_n \tilde{a}), \\
+    \lambda_2 = \tilde{u}_n, &
+    \alpha_2 = \Delta \rho - \Delta p/\tilde{a}^2, &
+    \mathbf{K}_2 = (1, \tilde{\mathbf{u}},
+        \tilde{H} - \tilde{a}^2/(\tilde{\gamma} - 1)), \\
+    \lambda_{3,4} = \tilde{u}_n, &
+    \alpha_{3,4} \mathbf{K}_{3,4} = \tilde{\rho}
+        (0, \Delta \mathbf{u}_t,
+        \tilde{\mathbf{u}} \cdot \Delta \mathbf{u}_t), & \\
+    \lambda_5 = \tilde{u}_n + \tilde{a}, &
+    \alpha_5 = (\Delta p + \tilde{\rho} \tilde{a} \Delta u_n)
+        /(2 \tilde{a}^2), &
+    \mathbf{K}_5 = (1, \tilde{\mathbf{u}} + \tilde{a} \mathbf{n},
+        \tilde{H} + \tilde{u}_n \tilde{a}),
+    \end{array}
+\]
+\pagebreak
+
+$ \Delta \mathbf{u}_t = \Delta \mathbf{u} - \Delta u_n \mathbf{n}
+$
+\pagebreak
+
+$ \tilde{H} - \tilde{a}^2/(\tilde{\gamma} - 1) $
+\pagebreak
+
+$ |\tilde{\mathbf{u}}|^2/2 $
+\pagebreak
+
+$ u_n - a $
+\pagebreak
+
+$ \lambda_L $
+\pagebreak
+
+$ \mathbf{U}_L + \alpha_1 \mathbf{K}_1 $
+\pagebreak
+
+$ \lambda_R $
+\pagebreak
+
+$ \lambda_L < 0 < \lambda_R $
+\pagebreak
+
+$ \lambda_L < \lambda_1 < \lambda_R $
+\pagebreak
+
+$ \mathbf{F}_L + \bar{\lambda}_1 \alpha_1 \mathbf{K}_1 $
+\pagebreak
+
+$ \bar{\lambda}_1 = \lambda_L (\lambda_R - \lambda_1)
+/(\lambda_R - \lambda_L) $
+\pagebreak
+
+$ |\lambda_1| $
+\pagebreak
+
+$ \lambda_1 - 2 \bar{\lambda}_1 $
+\pagebreak
+
+$ u_n + a $
+\pagebreak
+
+$ \mathbf{U}_R - \alpha_5 \mathbf{K}_5 $
+\pagebreak
+
+\[    \delta = 1 - \alpha_G - \frac{M_L}{\rho_L},
+\]
+\pagebreak
+
+$ M_L $
+\pagebreak
+
+$ \sum_i k_i \alpha_i \beta_i/(\rho_i C_{p,i}) $
+\pagebreak
+
+$ k_i $
+\pagebreak
+
+$ \beta_i $
+\pagebreak
+
+$ \alpha_L = 1 - \alpha_G $
+\pagebreak
+
+$ M = M^0 - \Delta t \, \nabla \cdot \dot{m}_L $
+\pagebreak
+
+$ h_e $
+\pagebreak
+
+\[    \frac{\partial (M h_e)}{\partial t} + \nabla \cdot (\dot{m}_L h_e)
+  + \frac{\partial (M K)}{\partial t} + \nabla \cdot (\dot{m}_L K)
+  - \nabla \cdot (\alpha_M \alpha_{eff} \nabla h_e) + W_p
+  = \sum_i \beta_i (T_i - T) + H + M \mathbf{U} \cdot \mathbf{g}
+  + \alpha_M \dot{Q}
+\]
+\pagebreak
+
+$ \alpha_M = M/\rho $
+\pagebreak
+
+$ \alpha_{eff} $
+\pagebreak
+
+$ W_p $
+\pagebreak
+
+$ T_i $
+\pagebreak
+
+$ \dot{Q} $
+\pagebreak
+
+\[    \frac{\partial (M Y_j)}{\partial t} + \nabla \cdot (\dot{m}_L Y_j)
+  - \nabla \cdot \left[ \alpha_M \left( \frac{\mu}{Sc}
+  + \frac{\mu_t}{Sc_t} \right) \nabla Y_j \right]
+  = S_j - K_j Y_j + \alpha_M \dot{\omega}_j
+\]
+\pagebreak
+
+$ S_j - K_j Y_j $
+\pagebreak
+
+$ \dot{\omega}_j $
+\pagebreak
+
+$ T_w $
+\pagebreak
+
+\[    q = f_L \left[ A_1 h_c (T_w - T_c) + A_2 h_q \max(T_w - T_c, 0)
+      + A_{2e} \frac{d \rho_v f L}{6} \right]
+      + (1 - f_L) h_G (T_w - T_G),
+\]
+\pagebreak
+
+$ f_L $
+\pagebreak
+
+$ T_c $
+\pagebreak
+
+$ T_G $
+\pagebreak
+
+$ h_q $
+\pagebreak
+
+$ \rho_v $
+\pagebreak
+
+$ A_1, A_2, A_{2e} $
+\pagebreak
+
+$ T_{sat}(p/x_s) $
+\pagebreak
+
+$ \langle x^k \rangle $
+\pagebreak
+
+$ k < 2N $
+\pagebreak
+
+$ \langle x^k \mathbf{u} \rangle $
+\pagebreak
+
+$ k < N $
+\pagebreak
+
+$ w_i $
+\pagebreak
+
+$ x_i $
+\pagebreak
+
+$ \mathbf{U}^T_i $
+\pagebreak
+
+\[    \alpha_i = w_i V(x_i), \qquad
+    \alpha = \sum_i \alpha_i, \qquad
+    d = \frac{1}{\alpha} \sum_i \alpha_i d_i, \qquad
+    \mathbf{U} = \frac{1}{\alpha} \sum_i \alpha_i \mathbf{U}^T_i
+\]
+\pagebreak
+
+$ x/\rho $
+\pagebreak
+
+$ \pi x^3/6 $
+\pagebreak
+
+$ d_i $
+\pagebreak
+
+$ \mathbf{U}_i $
+\pagebreak
+
+$ s_r $
+\pagebreak
+
+$ \min(\alpha_i/(s_r \alpha), 1) $
+\pagebreak
+
+$ p + 4 \sigma/d_i $
+\pagebreak
+
+\[    \frac{\psi - \psi^0}{\Delta t} = \nabla \cdot (\Gamma \nabla \psi),
+\]
+\pagebreak
+
+\[    F_f = U_f + \lambda_f A_f, \qquad
+    U_f = \Gamma_f |\mathbf{S}_f|
+          \frac{\psi_N - \psi_P}{\mathbf{n} \cdot \mathbf{d}}, \qquad
+    A_f = \Gamma_f |\mathbf{S}_f| \mathbf{k}_f \cdot (\nabla \psi)_f,
+\]
+\pagebreak
+
+$ \mathbf{k}_f $
+\pagebreak
+
+$ \lambda_f $
+\pagebreak
+
+$ \Gamma_f $
+\pagebreak
+
+\[    \mathbf{U}_c = \Big(\sum_f \mathbf{n}_f \mathbf{S}_f\Big)^{-1}
+    \cdot \sum_f \mathbf{n}_f \phi_f,
+\]
+\pagebreak
+
+$ \phi_f = (\mathbf{T}_f \cdot \mathbf{U}_c) \cdot \mathbf{S}_f $
+\pagebreak
+
+$ \mathbf{T}_f $
+\pagebreak
+
+$ \mathbf{S}_f $
+\pagebreak
+
+$ \mathbf{S}_f \cdot \mathbf{T}_f $
+\pagebreak
+
+\[      K_t = K_d \left( 1 + \frac{d \ln K_d}{d \ln |U_r|} \right),
+\]
+\pagebreak
+
+$ U_r $
+\pagebreak
+
+$ P = G(\alpha_G) S $
+\pagebreak
+
+$ \alpha P = G(\alpha) S $
+\pagebreak
+
+\[    K_{eff,i} = \frac{w_i m_i C_{p,i} (1 - e^{-\lambda_i \Delta t})}
+                     {\Delta t},
+\]
+\pagebreak
+
+$ s_i $
+\pagebreak
+
+\[    k_i = 1 - s_i
+        + \frac{s_i K_{eff,i} \Delta t}{C_L + \Delta t \sum_j K_{eff,j}},
+    \qquad
+    C_L = \max(M_L, \alpha_r \rho_L) C_{pv,L}.
+\]
+\pagebreak
+
+$ G (h + \Delta H_c) $
+\pagebreak
+
+$ \Delta H_c $
+\pagebreak
+
+\[    \Delta M_{v,i} = \left[1 - \exp\left(-(1 - f_1)
+    \frac{6 k_G \Delta t}{d_i}\right)\right]
+    (\alpha_i c_v^* - M_{v,i}),
+\]
+\pagebreak
+
+$ 1 - f_1 $
+\pagebreak
+
+$ 1 - h_2 $
+\pagebreak
+
+$ h_2 $
+\pagebreak
+
+$ \Theta = \mathrm{tr}(P)/3 $
+\pagebreak
+
+$ \Sigma = \Theta I - P $
+\pagebreak
+
+$ \Theta I - \Sigma $
+\pagebreak
+
+$ \Theta $
+\pagebreak
+
+$ \Sigma $
+\pagebreak
+
+\[    h_2 = 1 - \frac{1}{1 + \alpha^2 g_0^n}
+\]
+\pagebreak
+
+$ \alpha $
+\pagebreak
+
+$ g_0 $
+\pagebreak
+
+$ h_2 \in [0, 1] $
+\pagebreak
+
+\[    h_2 = \left(\frac{p_s}{p_s + p_k}\right)^n,
+    \quad
+    p_k = \max(\alpha \rho \Theta, p_{k,min}),
+    \quad
+    p_s = 4 \eta \alpha g_0 p_k + p_{fr}
+\]
+\pagebreak
+
+$ p_k $
+\pagebreak
+
+$ p_s $
+\pagebreak
+
+$ \eta = (1 + e)/2 $
+\pagebreak
+
+$ p_{fr} $
+\pagebreak
+
+$ p_{k,min} $
+\pagebreak
+
+\[    \kappa = \frac{5}{2} \rho \Theta
+    \frac{1 + \frac{12}{5} \eta^2 (4 \eta - 3) \alpha g_0}
+    {3 \tau_p^{-1} + 4 \eta (41 - 33 \eta) \tau_c^{-1}}
+\]
+\pagebreak
+
+$ \eta $
+\pagebreak
+
+$ \tau_p $
+\pagebreak
+
+$ \tau_c $
+\pagebreak
+
+\[    p = \rho \alpha (h_2 + 4 \eta \alpha g_0) \Theta
+\]
+\pagebreak
+
+\[    \nu = \frac{\Theta}{2}
+    \frac{1 + \frac{8}{5} \eta (3 \eta - 2) \alpha g_0}
+    {\tau_p^{-1} + \eta (2 - \eta) \tau_c^{-1}},
+    \quad
+    \tau_p^{-1} = \frac{\alpha_c K}{\rho},
+    \quad
+    \tau_c^{-1} = \frac{6 \alpha g_0 \sqrt{\Theta}}{d \sqrt{\pi}}
+\]
+\pagebreak
+
+$ \alpha_c $
+\pagebreak
+
+$ \rho $
+\pagebreak
+
+\[    K = \frac{4 C \rho_d}{d^2}
+\]
+\pagebreak
+
+$ \rho_d $
+\pagebreak
+
+\[    K = \frac{\rho_d}{\tau}
+\]
+\pagebreak
+
+$ \tau $
+\pagebreak
+
+\[    U_i = \frac{M_{e_i}}{M_0},
+    \qquad
+    \Sigma_{ij} = \frac{M_{e_i + e_j}}{M_0} - U_i U_j,
+    \qquad
+    \Theta = \frac{1}{3} \mathrm{tr}(\Sigma)
+\]
+\pagebreak
+
+$ M_{e_i} $
+\pagebreak
+
+\[    M_{k_1 \ldots k_n} = \sum_i w_i \prod_j \xi_{ij}^{k_j}.
+\]
+\pagebreak
+
+$ \alpha_i $
+\pagebreak
+
+\[    w_i = \frac{\alpha \alpha_i}{\pi d_i^3/6},
+\]
+\pagebreak
+
+$ \xi_i = \rho \pi d_i^3/6 $
+\pagebreak
+
+$ m_0 $
+\pagebreak
+
+$ \mathbf{U} $
+\pagebreak
+
+\[    M_{\mathbf{k}} = m_0 \int \prod_{j=1}^{d} v_j^{k_j}
+    \mathcal{N}(\mathbf{v}; \mathbf{U}, \Sigma) \, d\mathbf{v}
+\]
+\pagebreak
+
+\[    M_{\mathbf{k} + \mathbf{e}_i} = U_i M_{\mathbf{k}}
+      + \sum_{j=1}^{d} \Sigma_{ij} k_j M_{\mathbf{k} - \mathbf{e}_j},
+    \qquad
+    M_{\mathbf{0}} = m_0
+\]
+\pagebreak
+
+$ \Sigma = 0 $
+\pagebreak
+
+$ \Theta \mathbf{I} $
+\pagebreak
+
+$ \xi = 1 $
+\pagebreak
+
+\[    \langle \xi^k Y_j \rangle = Y_{j,1} m_{k+1} + Y_{j,0} (m_k - m_{k+1}),
+\]
+\pagebreak
+
+$ m_k = \langle \xi^k \rangle $
+\pagebreak
+
+$ \mu $
+\pagebreak
+
+$ 0 < \sigma^2 < \mu (1 - \mu) $
+\pagebreak
+
+$ \xi = 0 $
+\pagebreak
+
+$ w_\alpha $
+\pagebreak
+
+$ \xi_{\alpha,j} $
+\pagebreak
+
+\[    M_{k_1 \ldots k_d} = \sum_\alpha w_\alpha \prod_{j=1}^{d}
+    \xi_{\alpha,j}^{k_j}
+\]
+\pagebreak
+
+\end{document}

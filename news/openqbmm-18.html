@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<script src="../support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="../industry.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+  body { margin: 0; background: var(--color-bg); color: var(--color-text); font-family: var(--font-body); }
+  a { color: var(--color-accent-700); text-decoration: none; }
+  a:hover { color: var(--color-accent-900); }
+</style>
+</helmet>
+<div style="max-width:1180px;margin:0 auto;padding:0 24px 80px">
+
+  <header style="display:flex;align-items:center;justify-content:space-between;gap:24px;padding:20px 0;border-bottom:1px solid var(--color-divider);flex-wrap:wrap">
+    <a href="../index.html" style="display:flex;align-items:baseline;gap:8px;color:var(--color-text)">
+      <svg viewBox="0 0 64 64" width="30" height="30" aria-hidden="true" style="align-self:center;flex:none"><line x1="6" y1="56.5" x2="58" y2="56.5" stroke="var(--color-accent-800)" stroke-width="2.4" stroke-linecap="round"/><g stroke="var(--color-accent-800)" stroke-width="3.2" stroke-linecap="round"><line x1="15" y1="56.5" x2="15" y2="38.35"/><line x1="26" y1="56.5" x2="26" y2="14.15"/><line x1="38" y1="56.5" x2="38" y2="18.92"/><line x1="50" y1="56.5" x2="50" y2="41.68"/></g><path d="M6 54 C 15 54, 17 14, 29 13 S 45 42, 58 51" fill="none" stroke="var(--color-accent-600)" stroke-width="3.2" stroke-linecap="round"/><g fill="var(--color-accent-800)"><circle cx="15" cy="38.35" r="4.2"/><circle cx="26" cy="14.15" r="4.2"/><circle cx="38" cy="18.92" r="4.2"/><circle cx="50" cy="41.68" r="4.2"/></g></svg><span style="font-family:var(--font-body);font-size:25px;line-height:1;color:var(--color-accent-800)"><span style="font-weight:400">Open</span><span style="font-weight:600">QBMM</span></span>
+      <span style="font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:10px;letter-spacing:.12em;color:var(--color-accent-700)">v18.0</span>
+    </a>
+    <nav style="display:flex;gap:22px;align-items:center;font-size:14px;flex-wrap:wrap">
+      <a href="../index.html#capabilities">Features</a>
+      <a href="../applications.html">Applications</a>
+      <a href="../installation.html">Installation</a>
+      <a href="../validation/index.html">Validation</a>
+      <a href="../news.html" style="color:var(--color-accent-900);border-bottom:2px solid var(--color-accent);padding-bottom:2px">News</a>
+      <a href="../funding.html">Funding</a>
+      <a href="../contributors.html">Contributors</a>
+      <a href="../references.html">References</a>
+      <a href="../doxygen/index.html">Documentation</a>
+      <a class="btn btn-primary" href="https://github.com/OpenQBMM/OpenQBMM" style="font-size:13px;padding:7px 14px">GitHub</a>
+    </nav>
+  </header>
+
+<style>
+  .news h2 { margin:44px 0 12px; font-family:var(--font-heading); font-size:30px; }
+  .news p, .news li { font-size:16px; line-height:1.6; color:var(--color-neutral-800); }
+  .news ul { margin:8px 0; padding-left:22px; }
+  .news li { margin:4px 0; }
+  .news code { font-family:ui-monospace,SFMono-Regular,Menlo,monospace; font-size:14px; }
+</style>
+  <article class="news" style="padding:56px 0 0;max-width:72ch">
+    <p style="margin:0 0 16px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--color-accent-700)">2026-12-13</p>
+    <h1 style="margin:0 0 28px;font-family:var(--font-heading);font-weight:700;font-size:clamp(36px,4.5vw,58px);line-height:1">OpenQBMM 18 released</h1>
+<p>OpenQBMM 18 is now available. It is built and tested on OpenFOAM v2612 (<a href="https://www.openfoam.com">openfoam.com</a>).</p>
+<p>The release adds kineticBubbleFoam, a solver for polydisperse bubbly flows that transports the bubbles with a kinetic equation for their size and velocity, and replaces polydisperseBubbleFoam. It also brings:</p>
+<ul><li>
+a review of the libraries for moment inversion, moment transport and population balance;
+</li><li>
+first-order (Enskog) terms for the Boltzmann collision kernel;
+</li><li>
+mixing and reaction of a mixture fraction with its conditional compositions, with any
+ reaction mechanism OpenFOAM's chemistry reads;
+</li><li>
+a verification and validation framework, whose report is published on the new website.
+</li></ul>
+<p>The main changes are listed below.</p>
+<h2>Requirements and compatibility</h2>
+<ul><li>
+<strong>OpenFOAM v2612 (<a href="https://www.openfoam.com">openfoam.com</a>) is required.</strong> The continuous integration builds the
+ libraries, the applications and the unit tests on it, and runs the tests.
+</li><li>
+<strong>New names for multidimensional moment fields.</strong> Moment fields of several dimensions
+ join their orders with underscores (<code>moment.2_1_0.particles</code>).
+<ul><li>
+Cases with the old names, or with <code>quadratureProperties</code> in the old format, are read
+ with a warning.
+</li><li>
+<code>qbmmConvertMomentNames</code> and <code>qbmmConvertQuadratureProperties</code> convert them. Both
+ converters will be removed in release 19.
+</li></ul>
+</li><li>
+<strong><code>quadratureProperties</code> gives counts, not lists.</strong> A case gives <code>nMoments</code> for a
+ univariate quadrature, and <code>nVelocityDimensions</code>, <code>nSizeMoments</code> and
+ <code>transportedMoments</code> for a velocity one; the inversion builds the moment orders and
+ node indexes. Lists are still read, with a warning.
+</li><li>
+<strong>The multivariate field inversion is renamed.</strong> <code>basicVelocityMomentInversion</code> is
+ <code>basicMultivariateMomentInversion</code>; the old name is read with a warning and converted by
+ <code>qbmmConvertQuadratureProperties</code>.
+</li><li>
+<strong>Nodes of several dimensions have shorter names.</strong> A node is named by its indexes up to
+ the last dimension with more than one node (<code>node0</code> rather than <code>node0_0_0_0_0_0</code>).
+ Probes and function objects that name a node may need updating.
+</li><li>
+<strong>kineticBubbleFoam replaces polydisperseBubbleFoam.</strong> The two solvers do not share their
+ formulation, so cases of the old solver must be set up again.
+</li><li>
+<strong>mixingTransportFoam is retired.</strong> mixingReactingFoam on a frozen flow does the same.
+</li><li>
+<strong>Reynolds stress models on a phase need a patch.</strong> The LRR and SSG models on a phase need
+ a four-line patch of OpenFOAM, provided in <code>doc/</code> and sent upstream.
+</li></ul>
+<h2>kineticBubbleFoam</h2>
+<p><strong>Formulation</strong></p>
+<ul><li>
+The bubbles are described by a population balance in size and velocity, solved for its
+ moments with a monokinetic closure: each node of the size quadrature has its own velocity.
+</li><li>
+Each node is coupled to the mixture pressure.
+</li><li>
+zetaKinetic, a second-order kinetic scheme, transports the moments and the scalars
+ conditioned on size with realizable fluxes.
+</li></ul>
+<p><strong>Interfacial transfer</strong>, in a library of its own:</p>
+<ul><li>
+Drag:
+<ul><li>
+Schiller–Naumann, Ishii–Zuber and Tomiyama;
+</li><li>
+the swarm corrections of Simonnet et al. and of McClure et al. (2017, 2021, and 2021
+ with a plateau of the slip).
+</li></ul>
+</li><li>
+Lift (Tomiyama, Saffman–Mei).
+</li><li>
+Wall lubrication (Antal, Tomiyama).
+</li><li>
+Turbulent dispersion (Burns et al.).
+</li><li>
+Virtual mass.
+</li><li>
+The fluid-mediated stress (Panicker).
+</li><li>
+The bubble pressure of the agitation of a single bubble (Fox and Batchelor), with an
+ implicit treatment of the holdup.
+</li><li>
+The pseudo-turbulence of the liquid around the bubbles (Subramaniam).
+</li></ul>
+<p><strong>Coalescence and breakup</strong></p>
+<ul><li>
+Coalescence and breakup in a turbulent liquid, among them:
+<ul><li>
+the coalescence of Luo and of Lehr, Millies and Mewes;
+</li><li>
+the breakup of Luo and Svendsen in its original form.
+</li></ul>
+</li></ul>
+<p><strong>Turbulence of the liquid</strong></p>
+<ul><li>
+OpenFOAM's RAS and LES models, and the Reynolds stress models.
+</li></ul>
+<p><strong>Energy and species</strong></p>
+<ul><li>
+Heat and mass transfer, including the gas-side resistance.
+</li><li>
+Reactions in the liquid and in the gas, with the enhancement of absorption.
+</li><li>
+The Laplace pressure inside the bubbles (optional): the gas of each size is at the
+ pressure of the liquid plus 4 sigma/d, which sets its density and the solubility
+ equilibrium with the liquid, and the pressure of the nuclei.
+</li><li>
+Nucleation from a supersaturated liquid (classical theory).
+</li><li>
+Evaporation of the solvent.
+</li></ul>
+<p><strong>Boiling</strong> (experimental)</p>
+<ul><li>
+Thermal phase change of the bubbles.
+</li><li>
+Nucleation in a superheated liquid.
+</li><li>
+Wall boiling after Kurul and Podowski, with the dryout of the wall.
+</li></ul>
+<p><strong>Validation cases</strong></p>
+<ul><li>
+The bubble columns of Pfleger et al. and of Chen and Brooks.
+</li><li>
+A hot-air column, CO2 absorption columns, humidification and degassing.
+</li><li>
+The subcooled boiling of Bartolomei et al., and flashing.
+</li><li>
+A Taylor–Couette reactor with a free surface.
+</li><li>
+Verification cases for each exchange term.
+</li></ul>
+<p><strong>Robustness</strong></p>
+<ul><li>
+Unsupported set-ups are refused at start-up.
+</li><li>
+Iteration limits are inputs, and the solver warns when it reaches one unconverged.
+</li></ul>
+<h2>Velocity distributions and collisions</h2>
+<ul><li>
+<strong>Boltzmann collision kernel:</strong>
+<ul><li>
+first-order (Enskog) terms;
+</li><li>
+fourth-order coefficients corrected;
+</li><li>
+the radial distribution function of Torquato.
+</li></ul>
+</li><li>
+<strong>BGK and ES-BGK collision kernels:</strong>
+<ul><li>
+the equilibrium is checked on every moment;
+</li><li>
+the pair rate and pair tensor are corrected for polydisperse particles;
+</li><li>
+the implicit step acts on the transported moments.
+</li></ul>
+</li><li>
+<strong>Solvers:</strong>
+<ul><li>
+vdfTransportFoam now gives the same result in parallel as in serial;
+</li><li>
+in diluteVdfTransportFoam and oneWayCoupledVdfTransportFoam, the drag of the fluid on a
+ node, its Courant number and the fluid's volume fraction are corrected;
+</li><li>
+the velocity-distribution solvers take the realizability bound of their scheme as a
+ factor on the time step.
+</li></ul>
+</li><li>
+<strong>New cases:</strong> wall-bounded cooling, compared with reference data.
+</li></ul>
+<h2>Mixing and reaction</h2>
+<ul><li>
+<strong>mixingReactingFoam:</strong>
+<ul><li>
+a new mixing model, conditionalMixing, for turbulent reacting flows: the distribution
+ of the mixture fraction is described by a quadrature, and each node carries the
+ mean compositions conditioned on it. The nodes are mixed by the IEM mixing kernel,
+ and each reacts as an environment with OpenFOAM's chemistry, split
+ from the mixing;
+</li><li>
+the enthalpy of every environment is carried as a coordinate;
+</li><li>
+mass-weighted distributions.
+</li></ul>
+</li><li>
+<strong>New tutorials:</strong>
+<ul><li>
+mixing and reaction in one cell, and plug flow;
+</li><li>
+a channel with a fast reaction;
+</li><li>
+two streams mixing slowly, some with beta-GQMOM environments.
+</li></ul>
+</li></ul>
+<h2>Improvements and changes to moment inversion</h2>
+<ul><li>
+<strong>Recursion and tolerances:</strong>
+<ul><li>
+the Gaussian quadrature is built with the Golub–Welsch algorithm;
+</li><li>
+the floor on the denominators of the Wheeler recursion is removed;
+</li><li>
+tolerances scale with the moments, and the univariate inversion takes a relative
+ tolerance on zeta_k.
+</li></ul>
+</li><li>
+<strong>Univariate moment sets:</strong>
+<ul><li>
+realizability rationalised;
+</li><li>
+GQMOM continues the recurrence from three realizable moments;
+</li><li>
+GQMOM corrected for moment sets with zero variance and for the number of invertible
+ moments.
+</li></ul>
+</li><li>
+<strong>Gauss–Radau and Gauss–Lobatto</strong> read the abscissae they fix.
+</li><li>
+<strong>Multivariate inversions:</strong>
+<ul><li>
+CHyQMOM and CHyQMOM+ without overflow or negative weights;
+</li><li>
+the conditional variance of CHyQMOM+ corrected;
+</li><li>
+the tensor product inverts each direction in its own units;
+</li><li>
+a negligible node is judged on every velocity moment.
+</li></ul>
+</li><li>
+<strong>Failures and lookups:</strong>
+<ul><li>
+a cell that cannot be inverted is reported, and the run continues;
+</li><li>
+mapped lists find their elements by the exact orders.
+</li></ul>
+</li></ul>
+<h2>Moment transport</h2>
+<ul><li>
+<strong>Zeta scheme:</strong> the moment reconstruction, the boundary faces and the limiter are
+ corrected.
+</li><li>
+<strong>Velocity schemes:</strong>
+<ul><li>
+the Courant limit counts the boundary faces;
+</li><li>
+the reflected flux is rebalanced on every wall face;
+</li><li>
+the slope of the Vikas weights in a boundary cell is corrected.
+</li></ul>
+</li><li>
+<strong>Boundaries:</strong> scalars on boundary faces take the weights of their nodes.
+</li><li>
+<strong>Time integration:</strong> SSP-RK2 is available for univariate moment transport, on request.
+</li><li>
+<strong>Conditional advection:</strong> first-order, with the fluid velocity.
+</li></ul>
+<h2>Population balance and mixing models</h2>
+<ul><li>
+<strong>Sources:</strong>
+<ul><li>
+breakup acts on every size unless a smallest size is given;
+</li><li>
+erosion stops at the primary particle;
+</li><li>
+the bounds of the growth models apply to all of them;
+</li><li>
+the particle volume and the growth rate are corrected.
+</li></ul>
+</li><li>
+<strong>Aggregation and nucleation:</strong>
+<ul><li>
+nucleation in the size–velocity population balance, with a constant-rate model and its
+ case;
+</li><li>
+Brownian aggregation without a floor on the sizes.
+</li></ul>
+</li><li>
+<strong>Realizable ODE solver:</strong>
+<ul><li>
+integrates every step in full;
+</li><li>
+tolerances scaled by each moment, with one scale for the velocity components.
+</li></ul>
+</li><li>
+<strong>Mixing models:</strong> the factor of one half is restored in the IEM and Fokker–Planck drift.
+</li></ul>
+<h2>Other solvers</h2>
+<ul><li>
+The AUSM, AUSM+ and Roe fluxes of the compressible solvers now follow their papers.
+</li><li>
+buoyantPbePimpleFoam is repaired, with its tutorial.
+</li><li>
+The private phase-system libraries of denseAGFoam and of the velocity-distribution solvers
+ are in namespaces of their own, so these solvers run with function objects. denseAGFoam
+ states at start-up that it is under review.
+</li></ul>
+<h2>Verification and validation</h2>
+<p>The unit tests, the verification cases and the validation cases are now run and checked automatically, against their baselines and their reference data, by scripts that write the validation report.</p>
+<ul><li>
+<strong>Unit tests:</strong> the suite asserts and reports failures, with more than a hundred tests.
+</li><li>
+<strong>Scripts:</strong>
+<ul><li>
+<code>qbmmValidate</code> runs the cases in tiers;
+</li><li>
+<code>qbmmRegression</code> and <code>qbmmCompareReference</code> check them against their baselines and
+ reference data;
+</li><li>
+<code>qbmmReport</code> writes the validation report published on the site.
+</li></ul>
+</li><li>
+<strong>Cases:</strong>
+<ul><li>
+each tutorial and validation case has an <code>Allrun</code> and an <code>Allclean</code>, and fails on error;
+</li><li>
+the cases that no longer ran are repaired.
+</li></ul>
+</li></ul>
+<h2>Website and documentation</h2>
+<ul><li>
+A new website, with:
+<ul><li>
+instructions to install, test and validate;
+</li><li>
+the applications;
+</li><li>
+the validation report.
+</li></ul>
+</li><li>
+Doxygen documentation of the code.
+</li></ul>
+<h2>Declaration of AI use</h2>
+<p>The work in this release was performed with the help of Claude, by Anthropic. The models used were Claude Opus 5, Claude Opus 5.5, Claude Sonnet 5, Claude Fable 5.1 and Claude Fable 5.2.</p>
+    <p style="margin-top:48px"><a href="../news.html">← All announcements</a></p>
+  </article>
+
+  <footer style="margin-top:80px;padding-top:24px;border-top:1px solid var(--color-divider);display:flex;justify-content:space-between;gap:32px;flex-wrap:wrap;font-size:13px;color:var(--color-neutral-700)">
+    <p style="margin:0;max-width:62ch">OPENFOAM® is a registered trademark of OpenCFD Limited. OpenQBMM is not approved or endorsed by OpenCFD Limited.</p>
+    <div style="display:flex;flex-direction:column;gap:6px">
+      <p style="margin:0">Follow OpenQBMM on <a href="https://x.com/OpenQBMM" rel="me">X @OpenQBMM</a> and <a href="https://bsky.app/profile/openqbmm.bsky.social" rel="me">Bluesky @openqbmm.bsky.social</a></p>
+      <p style="margin:0">Copyright © 2014–2026 OpenQBMM developers</p>
+    </div>
+  </footer>
+</div>
+
+</x-dc>
+</body>
+</html>
