@@ -1,0 +1,26 @@
+var a04010 =
+[
+    [ "dictTable", "a04010.html#af363db3b15b36bf4fa7997d250543a18", null ],
+    [ "scalarTable", "a04010.html#acaeea9792724877a3bebe88ab0dff000", null ],
+    [ "phasePair", "a04010.html#a8024cea9a2054c98e58681428a678b57", null ],
+    [ "~phasePair", "a04010.html#acdbac428a23fdde9735401736b9e6c5d", null ],
+    [ "dispersed", "a04010.html#a7be4a4c93e10c93d964fdca10c76b522", null ],
+    [ "continuous", "a04010.html#a84b1be990e107844c7ba1243d6ca2f06", null ],
+    [ "name", "a04010.html#a73572f70de721e7793f801ae26c5a6c5", null ],
+    [ "rho", "a04010.html#aba9cd0c89afcb2b70e8b2073ff822bc4", null ],
+    [ "magUr", "a04010.html#a05a2f198b4a7308f836dbf8b996d93f9", null ],
+    [ "Ur", "a04010.html#aaa86a5653491552ae1da213accc1ca8e", null ],
+    [ "Re", "a04010.html#ac35385dd852138436c41570e110ad9d0", null ],
+    [ "Pr", "a04010.html#a955239be10a6537cedc80d21d91cb8b8", null ],
+    [ "We", "a04010.html#a4e370fd4045a4d0915ab0c10d6613c0c", null ],
+    [ "Eo", "a04010.html#afdcdcb9952b7bba161031cd918032fb3", null ],
+    [ "EoH1", "a04010.html#abb9f5731f4b9441b6fca9885d4951424", null ],
+    [ "EoH2", "a04010.html#a6a1bb6ce5caed93b6c40ddb8504e96ef", null ],
+    [ "Mo", "a04010.html#a92e11a540af701d64c15950a47658158", null ],
+    [ "Ta", "a04010.html#ab601873007aa6aa6c4df87120e3d8546", null ],
+    [ "E", "a04010.html#aec38136fcf2b707401cf1210ce1e0aee", null ],
+    [ "phase1", "a04010.html#ac6f6ab480de74c3a3874a4a3d308edf8", null ],
+    [ "phase2", "a04010.html#a65d4017a11ef82813833e001cb52b68b", null ],
+    [ "g", "a04010.html#ac3e3783d2bb513b921a2c7f860a2af10", null ],
+    [ "sigma", "a04010.html#acf44e5f9a941a732966899a12392b8f4", null ]
+];

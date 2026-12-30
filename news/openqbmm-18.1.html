@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<script src="../support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="../industry.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+  body { margin: 0; background: var(--color-bg); color: var(--color-text); font-family: var(--font-body); }
+  a { color: var(--color-accent-700); text-decoration: none; }
+  a:hover { color: var(--color-accent-900); }
+</style>
+</helmet>
+<div style="max-width:1180px;margin:0 auto;padding:0 24px 80px">
+
+  <header style="display:flex;align-items:center;justify-content:space-between;gap:24px;padding:20px 0;border-bottom:1px solid var(--color-divider);flex-wrap:wrap">
+    <a href="../index.html" style="display:flex;align-items:baseline;gap:8px;color:var(--color-text)">
+      <svg viewBox="0 0 64 64" width="30" height="30" aria-hidden="true" style="align-self:center;flex:none"><line x1="6" y1="56.5" x2="58" y2="56.5" stroke="var(--color-accent-800)" stroke-width="2.4" stroke-linecap="round"/><g stroke="var(--color-accent-800)" stroke-width="3.2" stroke-linecap="round"><line x1="15" y1="56.5" x2="15" y2="38.35"/><line x1="26" y1="56.5" x2="26" y2="14.15"/><line x1="38" y1="56.5" x2="38" y2="18.92"/><line x1="50" y1="56.5" x2="50" y2="41.68"/></g><path d="M6 54 C 15 54, 17 14, 29 13 S 45 42, 58 51" fill="none" stroke="var(--color-accent-600)" stroke-width="3.2" stroke-linecap="round"/><g fill="var(--color-accent-800)"><circle cx="15" cy="38.35" r="4.2"/><circle cx="26" cy="14.15" r="4.2"/><circle cx="38" cy="18.92" r="4.2"/><circle cx="50" cy="41.68" r="4.2"/></g></svg><span style="font-family:var(--font-body);font-size:25px;line-height:1;color:var(--color-accent-800)"><span style="font-weight:400">Open</span><span style="font-weight:600">QBMM</span></span>
+      <span style="font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:10px;letter-spacing:.12em;color:var(--color-accent-700)">v18.1</span>
+    </a>
+    <nav style="display:flex;gap:22px;align-items:center;font-size:14px;flex-wrap:wrap">
+      <a href="../index.html#capabilities">Features</a>
+      <a href="../applications.html">Applications</a>
+      <a href="../installation.html">Installation</a>
+      <a href="../validation/index.html">Validation</a>
+      <a href="../news.html" style="color:var(--color-accent-900);border-bottom:2px solid var(--color-accent);padding-bottom:2px">News</a>
+      <a href="../funding.html">Funding</a>
+      <a href="../contributors.html">Contributors</a>
+      <a href="../references.html">References</a>
+      <a href="../doxygen/index.html">Documentation</a>
+      <a class="btn btn-primary" href="https://github.com/OpenQBMM/OpenQBMM" style="font-size:13px;padding:7px 14px">GitHub</a>
+    </nav>
+  </header>
+
+<style>
+  .news h2 { margin:44px 0 12px; font-family:var(--font-heading); font-size:30px; }
+  .news p, .news li { font-size:16px; line-height:1.6; color:var(--color-neutral-800); }
+  .news ul { margin:8px 0; padding-left:22px; }
+  .news li { margin:4px 0; }
+  .news code { font-family:ui-monospace,SFMono-Regular,Menlo,monospace; font-size:14px; }
+</style>
+  <article class="news" style="padding:56px 0 0;max-width:72ch">
+    <p style="margin:0 0 16px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--color-accent-700)">2026-12-30</p>
+    <h1 style="margin:0 0 28px;font-family:var(--font-heading);font-weight:700;font-size:clamp(36px,4.5vw,58px);line-height:1">OpenQBMM 18.1 released</h1>
+<p>OpenQBMM 18.1 corrects one error of OpenQBMM 18.0 in kineticBubbleFoam. No other solver or library changes, and the case files stay as they are. It is built and tested on OpenFOAM v2612 (<a href="https://www.openfoam.com">openfoam.com</a>).</p>
+<h2>The correction</h2>
+<p>The volumetric flux of the liquid phase did not include the drag of the bubbles, although the velocity of the liquid did. As a consequence, momentum was not conserved, and the liquid lost part of its rotation where the drag is strong, as with small bubbles.</p>
+<p>A new unit test, <code>test/kineticBubbleFoamVortex</code>, follows a vortex of water with small bubbles.</p>
+<h2>Effect on existing cases</h2>
+<p>The results of kineticBubbleFoam change. In the short validation cases the change is small: 35 of the 36 comparisons with the reference data move by less than 3 %, and all of them stay within their tolerance. We recommend running again the cases previously run with kineticBubbleFoam.</p>
+<p>The <a href="../validation/index.html">validation report</a> shows the results of kineticBubbleFoam with OpenQBMM 18.1.</p>
+<h2>How to update</h2>
+<p>The <code>master</code> branch holds the new release, and its tag is <a href="https://github.com/OpenQBMM/OpenQBMM/tree/OpenFOAM-v2612.1">OpenFOAM-v2612.1</a>. After updating the sources, build the libraries and the applications again with <code>./Allwmake -j</code>.</p>
+    <p style="margin-top:48px"><a href="../news.html">← All announcements</a></p>
+  </article>
+
+  <footer style="margin-top:80px;padding-top:24px;border-top:1px solid var(--color-divider);display:flex;justify-content:space-between;gap:32px;flex-wrap:wrap;font-size:13px;color:var(--color-neutral-700)">
+    <p style="margin:0;max-width:62ch">OPENFOAM® is a registered trademark of OpenCFD Limited. OpenQBMM is not approved or endorsed by OpenCFD Limited.</p>
+    <div style="display:flex;flex-direction:column;gap:6px">
+      <p style="margin:0">Follow OpenQBMM on <a href="https://x.com/OpenQBMM" rel="me">X @OpenQBMM</a> and <a href="https://bsky.app/profile/openqbmm.bsky.social" rel="me">Bluesky @openqbmm.bsky.social</a></p>
+      <p style="margin:0">Copyright © 2014–2026 OpenQBMM developers</p>
+    </div>
+  </footer>
+</div>
+
+</x-dc>
+</body>
+</html>

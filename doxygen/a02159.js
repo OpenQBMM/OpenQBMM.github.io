@@ -1,0 +1,6 @@
+var a02159 =
+[
+    [ "Info<< \"Courant Number of the liquid max: \"<< liquidCoNum<< endl;scalar fractionsCoNum=gMax(fluid.outflowRate().primitiveField()) *runTime.deltaTValue();if(fluid.outflowRateSet()) { Info<< \"Courant Number of the fractions max: \"<< fractionsCoNum<< endl;} else { fractionsCoNum=bubbles.velocityCoNum();Info<< \"Courant Number of the node velocities max: \"<< fractionsCoNum<< endl;} CoNum=max(liquidCoNum, fractionsCoNum);const scalar realizableFactor=0.95 *fluid.realizableDeltaTFactor();const scalar maxCoFactor=maxCo/(CoNum+SMALL);const scalar freeFactor=min(min(maxCoFactor, 1+0.1 *maxCoFactor), scalar(1.2));if(realizableFactor< freeFactor) { Info<< \"deltaT factor: realizable transport = \"<< realizableFactor<< endl;maxCo=realizableFactor *(CoNum+SMALL);} const scalar bubblePressureCoNum=fluid.bubblePressureCoNum();if(bubblePressureCoNum > 0 &&fluid.implicitBubblePressure()) { Info<< \"Courant Number of the bubble pressure max: \"<< bubblePressureCoNum<< endl;} else if(bubblePressureCoNum > 0) { const scalar maxCoBubblePressure=runTime.controlDict().getOrDefault< scalar >", "a02159.html#a7bc916d0297cca6dfeec4c90353c2b37", null ],
+    [ "CoNum", "a02159.html#ab7212aaf6d0ec5a5b5cd0b3b6a0c2741", null ],
+    [ "liquidCoNum", "a02159.html#a85a0e1959c9d70136eba9cd5be6f585b", null ]
+];

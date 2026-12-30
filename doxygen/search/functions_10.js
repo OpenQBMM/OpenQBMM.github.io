@@ -1,0 +1,13 @@
+var searchData=
+[
+  ['q_0',['q',['../a03558.html#ab6e9d71b0d0b6bb95785fd8aa4d2b5ac',1,'Foam::wallBoilingFvPatchScalarField']]],
+  ['qevaporation_1',['qEvaporation',['../a03558.html#a974919168628068408dc325d27320b06',1,'Foam::wallBoilingFvPatchScalarField']]],
+  ['qliquid_2',['qLiquid',['../a03558.html#adf7663db1327df84f6f03f6d18984ca7',1,'Foam::wallBoilingFvPatchScalarField']]],
+  ['quadrature_3',['quadrature',['../a02866.html#a3206d1039f3b9e851c2b4618dd572522',1,'Foam::GolubWelsch::quadrature()'],['../a02970.html#ab2236aaf0d12144c3879bf868e8eb5b6',1,'Foam::PDFTransportModels::univariatePDFTransportModel::quadrature()'],['../a02974.html#a182d17433b88b32ae946865a6d10599d',1,'Foam::PDFTransportModels::velocityPDFTransportModel::quadrature()'],['../a03562.html#a491199a7d7e9cb1fc66675eb0071d3df',1,'Foam::dispersedPhase::quadrature()']]],
+  ['quadratureapproximation_4',['quadratureApproximation',['../a03238.html#a9962e51847afa648c3ad75dd9600db0c',1,'Foam::quadratureApproximation::quadratureApproximation(const word &amp;name, const fvMesh &amp;mesh, const List&lt; supportType &gt; &amp;supports)'],['../a03238.html#aeff11df4531d27cd8235c9cf9fd6b59d',1,'Foam::quadratureApproximation::quadratureApproximation(const word &amp;dictName, const word &amp;name, const momentFieldSetType &amp;mFieldSet, bool calcQuadratureOnCreation=false)']]],
+  ['quadraturenode_5',['quadratureNode',['../a03242.html#ac142522302fc68a60ba3f4706e1fe102',1,'Foam::quadratureNode::quadratureNode(const word &amp;name, const word &amp;distributionName, const fvMesh &amp;mesh, const dimensionSet &amp;weightDimensions, const PtrList&lt; dimensionSet &gt; &amp;abscissaeDimensions, const wordList &amp;boundaryTypes)'],['../a03242.html#a763f3e8c60ae2fc702363885d895977f',1,'Foam::quadratureNode::quadratureNode(const word &amp;name, const word &amp;distributionName, const fvMesh &amp;mesh, const dimensionSet &amp;weightDimensions, const PtrList&lt; dimensionSet &gt; &amp;abscissaeDimensions)']]],
+  ['quenchingcoefficient_6',['quenchingCoefficient',['../a02694.html#adeee7d6e3cc2a637e137270d52b10b62',1,'Foam::interfacialTransfer::heatFluxPartitionModel::quenchingCoefficient()'],['../a02698.html#af7d119c4b8dac238ea526740818e191c',1,'Foam::interfacialTransfer::heatFluxPartitionModels::KurulPodowski::quenchingCoefficient()']]],
+  ['qvapour_7',['qVapour',['../a03558.html#a4d51379ce547440ccff9446f66719ef9',1,'Foam::wallBoilingFvPatchScalarField']]],
+  ['qvapourface_8',['qVapourFace',['../a03558.html#a3840da47a5f3cae6ada9129d60efe43b',1,'Foam::wallBoilingFvPatchScalarField']]],
+  ['qwall_9',['qWall',['../a03558.html#a48bb8eac601755a4f7424903b6153cb7',1,'Foam::wallBoilingFvPatchScalarField']]]
+];
